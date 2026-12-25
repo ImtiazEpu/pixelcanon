@@ -149,6 +149,6 @@ New topics and corrections are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) 
 
 ## License
 
-[MIT](LICENSE) © 2026 Imtiaz Epu.
+[MIT](LICENSE) © 2026 Imtiaz Ahmed.
 
 PixelCanon is an independent project and is not affiliated with Anthropic.
