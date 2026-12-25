@@ -39,6 +39,7 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Borders and dividers](skills/pixelcanon/references/borders.md) | When to use lines, opacity, insets, inputs |
 | [Table density](skills/pixelcanon/references/table-density.md) | Row height, padding and font presets, saved choices, touch defaults |
 | [Share dialogs](skills/pixelcanon/references/share-dialogs.md) | Roles, pending invites, copy link, public access warnings |
+| [Team members pages](skills/pixelcanon/references/team-members.md) | Invites, seats, roles, inactive members, last owner |
 | [Clear differences](skills/pixelcanon/references/clear-differences.md) | Type, spacing and gray scales without near-duplicates |
 
 ## Install
