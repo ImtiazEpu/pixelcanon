@@ -4,6 +4,12 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+## 1.3.0 - 2026-12-25
+
+### Added
+
+- Table density topic: three presets, saved choices and touch defaults
+
 ## 1.2.0 - 2026-12-25
 
 ### Added

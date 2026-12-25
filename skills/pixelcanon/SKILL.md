@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for avatars, shadows, page and content layout, form spacing, alignment, toasts, dark mode, empty space, borders, share dialogs, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for avatars, shadows, page and content layout, form spacing, alignment, toasts, dark mode, empty space, borders, table density, share dialogs, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -31,6 +31,7 @@ In each file, "Rules" holds the core rules, and "Implementation notes" covers ac
 | Dark themes, surface colors | [dark-mode-depth.md](references/dark-mode-depth.md) (incomplete) |
 | Dashboards, density, focus, line length | [empty-space.md](references/empty-space.md) |
 | Borders, dividers, settings lists, table lines, inputs | [borders.md](references/borders.md) |
+| Data tables, long lists, density settings | [table-density.md](references/table-density.md) |
 | Share dialogs, invites, roles, public links | [share-dialogs.md](references/share-dialogs.md) |
 | Type scale, spacing scale, grays, near-duplicate values | [clear-differences.md](references/clear-differences.md) |
 
@@ -43,7 +44,7 @@ For a full page or a general UI review, start with clear-differences, alignment,
 - Left edges: 1 main, 3 at most. Never 1 to 4px apart.
 - Shadows: straight down, blur is twice the drop. Card `0 4px 8px`, menu `0 12px 24px`, dialog `0 24px 48px`.
 - Text lines: 45 to 75 characters.
-- Tables: text left, numbers right, no vertical lines.
+- Tables: text left, numbers right, no vertical lines. Row height, padding and font: 52/16/15px, 40/12/14px or 32/8/13px.
 - Dividers: 6 to 8% opacity. Input borders: at least 3:1 contrast.
 - Avatars: 24, 32, 40 or 64px.
 - Close but not equal looks like a mistake: match values, or make them clearly different. Headings are at least 1.5x body, and gaps are equal or doubled.

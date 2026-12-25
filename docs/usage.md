@@ -65,6 +65,7 @@ Fixing one topic at a time keeps each change easy to check.
 | Shadows | `/pixelcanon find every box-shadow and map it to card, menu or dialog` |
 | Alignment | `/pixelcanon count the left edges on the profile page` |
 | Tables | `/pixelcanon check column alignment and lines in our tables` |
+| Density | `/pixelcanon add Comfortable, Compact and Dense presets to our tables` |
 | Toasts | `/pixelcanon audit our toasts for timing, stacking and accessibility` |
 | Borders | `/pixelcanon find borders we can replace with space or background` |
 | Sharing | `/pixelcanon review our share dialog for unclear access and roles` |
