@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for avatars, icons, toolbars, shadows, page and content layout, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, toasts, instant feedback, dark mode, screen states, responsive layouts, empty space, borders, status badges, table density, share dialogs, team member pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for avatars, icons, toolbars, shadows, page and content layout, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, dark mode, screen states, responsive layouts, empty space, borders, status badges, table density, share dialogs, team member pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -49,6 +49,7 @@ For other UI work, such as a small fix, use the steps above.
 | Page composition, visual weight, lopsided layouts | [visual-balance.md](references/visual-balance.md) |
 | Palettes, accent colors, tinted grays, busy screens | [color-balance.md](references/color-balance.md) |
 | Text and icon contrast, gray text, text on images | [color-contrast.md](references/color-contrast.md) |
+| Gradients, banding, text on gradients | [gradients.md](references/gradients.md) |
 | Toasts, snackbars, Undo, temporary messages | [toasts.md](references/toasts.md) |
 | Likes, toggles, pending states, slow requests, offline changes | [instant-feedback.md](references/instant-feedback.md) |
 | Dark themes, surface colors | [dark-mode-depth.md](references/dark-mode-depth.md) (incomplete) |
@@ -73,6 +74,7 @@ For a full page or a general UI review, start with color-contrast, type-scale, s
 - Left edges: 1 main, 3 at most. Never 1 to 4px apart.
 - Color: about 60% neutral, 30% surfaces and 10% accent, with three accent elements at most.
 - Contrast: 4.5:1 for text and placeholders, 3:1 for large text, icons and input borders. Use solid grays.
+- Gradients: blend far-apart hues with `in oklch` or a middle stop. Text passes at the worst point.
 - Balance: no half of the screen holds more than about 60% of the visual mass.
 - Shadows: straight down, two layers at about 8% in a tinted near-black. Contact `0 1px 2px`, plus lift: card `0 4px 8px`, menu `0 12px 24px`, dialog `0 24px 48px`. In dark mode, use lighter surfaces and a 1px light top edge.
 - Type scale: 16, 20, 25, 31 and 39px, 5 sizes at most, weights 400 and 600.
