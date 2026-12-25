@@ -93,6 +93,10 @@ Or type `/pixelcanon` with a question. Claude reads only the topics your task ne
 | Blank pages | `/pixelcanon improve the new document screen` |
 | Search and filters | `/pixelcanon add a live result count to the filter button` |
 | First run | `/pixelcanon replace the product tour with a setup checklist` |
+| Permission prompts | `/pixelcanon plan when to ask for notifications` |
+| Charts | `/pixelcanon check the dashboard charts for misleading axes` |
+| Tree views | `/pixelcanon make the folder tree work with the keyboard` |
+| Prompt inputs | `/pixelcanon add the missing states to the chat box` |
 | Balance | `/pixelcanon check whether the dashboard looks lopsided or top-heavy` |
 | Tables | `/pixelcanon check column alignment and lines in our tables` |
 | Status | `/pixelcanon make our status badges readable at a glance` |

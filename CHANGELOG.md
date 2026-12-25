@@ -4,6 +4,19 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+## 1.10.0 - 2026-12-25
+
+### Added
+
+- Permission prompts topic: timing, wording, denied state and Apple's rule for screens before the system prompt
+- Charts topic: zero baseline, one accent, direct labels, 5 series at most and notes on spikes
+- Tree views topic: indent, guide lines, keyboard control, loading per folder and drag and drop
+- Prompt inputs topic: five states, a growing field, uploads in place, and Send that becomes Stop
+
+### Changed
+
+- Responsive layouts topic: cards for table rows below about 640px, large numbers on one line, room under fixed bars, and larger targets for touch only
+
 ## 1.9.0 - 2026-12-25
 
 ### Added

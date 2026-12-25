@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for design tokens, corner radius, avatars, icons, buttons, toolbars, shadows, page and content layout, font choice, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, loading skeletons, dark mode, screen states, responsive layouts, empty space, borders, status badges, overview cards, table density, share dialogs, team member pages, money and payment screens, free UI fonts, billing pages, blank pages and editors, search and filters, onboarding, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for design tokens, corner radius, avatars, icons, buttons, toolbars, shadows, page and content layout, font choice, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, loading skeletons, dark mode, screen states, responsive layouts, empty space, borders, status badges, overview cards, table density, share dialogs, team member pages, money and payment screens, free UI fonts, billing pages, blank pages and editors, search and filters, onboarding, permission prompts, charts, tree views, AI prompt inputs, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -72,6 +72,10 @@ For other UI work, such as a small fix, use the steps above.
 | New documents, editors, placeholders, slash commands | [blank-pages.md](references/blank-pages.md) |
 | Search, filters, booking flows, map and list views | [search-flows.md](references/search-flows.md) |
 | Onboarding, product tours, setup checklists, tips | [first-run.md](references/first-run.md) |
+| Notification, camera and location permissions | [permission-prompts.md](references/permission-prompts.md) |
+| Bar and line charts, trends, reports | [charts.md](references/charts.md) |
+| File explorers, folders, nested lists | [tree-views.md](references/tree-views.md) |
+| AI chat boxes, message composers, attachments | [prompt-inputs.md](references/prompt-inputs.md) |
 | Near-duplicate sizes, gaps and grays | [clear-differences.md](references/clear-differences.md) |
 
 For a full page or a general UI review, start with color-contrast, type-scale, spacing-scale, color-balance, clear-differences, alignment, empty-space, form-spacing, borders, screen-states and responsive-layouts, then add the topics for the components on the page.
@@ -110,4 +114,8 @@ For a full page or a general UI review, start with color-contrast, type-scale, s
 - New pages: cursor in the title, one hint line, and starting points that disappear at the first key.
 - Search on phones: its own screen, one step at a time, and a live count on the filter button.
 - First run: one question at most, a 3 to 5 step checklist, one tip at a time, and Skip in a fixed place.
+- Permissions: ask after the action that needs it, one at a time, with a way back through Settings.
+- Charts: bars start at 0, one accent, labels at the line ends, and 5 series at most.
+- Trees: 16px per level, a guide line per open folder, and full keyboard control.
+- Prompt boxes: a ring around the whole box, uploads in place, and Send becomes Stop.
 - Toasts: 4s plus 1s per 10 words, 3 at most.

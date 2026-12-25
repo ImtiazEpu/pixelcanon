@@ -50,6 +50,10 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Blank pages and editors](skills/pixelcanon/references/blank-pages.md) | Cursor in the title, hints, hidden actions, starting points |
 | [Search and filters](skills/pixelcanon/references/search-flows.md) | Full-screen search, steps, live counts, map and list switch |
 | [First run and onboarding](skills/pixelcanon/references/first-run.md) | One question, started checklist, single tips, skip and resume |
+| [Permission prompts](skills/pixelcanon/references/permission-prompts.md) | Timing, wording, denied state, one request at a time |
+| [Charts](skills/pixelcanon/references/charts.md) | Zero baseline, one accent, direct labels, notes on spikes |
+| [Tree views](skills/pixelcanon/references/tree-views.md) | Indent, guide lines, keyboard, loading, drag and drop |
+| [Prompt inputs](skills/pixelcanon/references/prompt-inputs.md) | AI chat box states, growing field, uploads, Send and Stop |
 | [Toast notifications](skills/pixelcanon/references/toasts.md) | Duration, position, stacking, Undo, accessibility |
 | [Instant feedback](skills/pixelcanon/references/instant-feedback.md) | Updating before the server replies, pending items, retries, rollback |
 | [Dark mode depth](skills/pixelcanon/references/dark-mode-depth.md) | Surface levels, light edges (incomplete, help welcome) |
