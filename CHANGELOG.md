@@ -4,12 +4,15 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+## 1.16.0 - 2026-12-25
+
 ### Added
 
 - Copy buttons topic: confirming only real copies, a 2 second reset, raw values and announcements
 - Scroll position topic: back to the same place, fixed headers, section links and endless lists
 - Resizable panels topic: grab area, limits, snapping shut, steady dragging and a saved width
 - Pull to refresh topic: a clear distance, resistance, one indicator and a list that stays usable
+- Bulk actions topic: a three-state header box, exact numbers, selection across pages and undo
 
 ## 1.15.0 - 2026-12-25
 
