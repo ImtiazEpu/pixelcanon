@@ -5,10 +5,10 @@
   "description": "Exact UI design rules for building and reviewing interfaces: spacing, alignment, shadows, borders, toasts, avatars, dark mode and more",
   "author": {
     "name": "Imtiaz Ahmed",
-    "url": "https://github.com/ImtiazEpu"
+    "url": "https://github.com/imtiazepu"
   },
-  "homepage": "https://github.com/ImtiazEpu/pixelcanon",
-  "repository": "https://github.com/ImtiazEpu/pixelcanon",
+  "homepage": "https://github.com/imtiazepu/pixelcanon",
+  "repository": "https://github.com/imtiazepu/pixelcanon",
   "license": "MIT",
   "keywords": ["ui", "design", "ux", "frontend", "accessibility", "design-review"]
 }

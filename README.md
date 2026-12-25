@@ -42,14 +42,14 @@ Choose one of the two options. You don't need both.
 Run these inside Claude Code:
 
 ```text
-/plugin marketplace add ImtiazEpu/pixelcanon
+/plugin marketplace add imtiazepu/pixelcanon
 /plugin install pixelcanon@pixelcanon
 ```
 
 Or in one step, with Claude Code 2.1.275 or later:
 
 ```text
-/plugin install pixelcanon --marketplace ImtiazEpu/pixelcanon
+/plugin install pixelcanon --marketplace imtiazepu/pixelcanon
 ```
 
 Then run `/reload-plugins`, or start a new session.
@@ -61,7 +61,7 @@ Clone the repository, then copy the skill folder to where you want it.
 **Global**, for all your projects:
 
 ```bash
-git clone https://github.com/ImtiazEpu/pixelcanon.git
+git clone https://github.com/imtiazepu/pixelcanon.git
 mkdir -p ~/.claude/skills
 cp -r pixelcanon/skills/pixelcanon ~/.claude/skills/
 ```
@@ -69,7 +69,7 @@ cp -r pixelcanon/skills/pixelcanon ~/.claude/skills/
 **Project**, for one project. Run this from the project root:
 
 ```bash
-git clone https://github.com/ImtiazEpu/pixelcanon.git /tmp/pixelcanon
+git clone https://github.com/imtiazepu/pixelcanon.git /tmp/pixelcanon
 mkdir -p .claude/skills
 cp -r /tmp/pixelcanon/skills/pixelcanon .claude/skills/
 ```

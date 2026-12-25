@@ -22,7 +22,7 @@ This applies to issues, pull requests and any other space run by this project.
 
 ## Reporting
 
-Report a problem privately to the maintainer, using the contact details on [his GitHub profile](https://github.com/ImtiazEpu). For serious abuse, you can also [report it to GitHub](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam). Please don't open a public issue about a person. Reports are handled as discreetly as possible.
+Report a problem privately to the maintainer, using the contact details on [his GitHub profile](https://github.com/imtiazepu). For serious abuse, you can also [report it to GitHub](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam). Please don't open a public issue about a person. Reports are handled as discreetly as possible.
 
 ## Enforcement
 

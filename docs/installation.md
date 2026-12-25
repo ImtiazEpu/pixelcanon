@@ -18,7 +18,7 @@ Inside Claude Code:
 1. Add this repository as a marketplace:
 
    ```text
-   /plugin marketplace add ImtiazEpu/pixelcanon
+   /plugin marketplace add imtiazepu/pixelcanon
    ```
 
 2. Install the plugin:
@@ -32,13 +32,13 @@ Inside Claude Code:
 With Claude Code 2.1.275 or later, you can do steps 1 and 2 together:
 
 ```text
-/plugin install pixelcanon --marketplace ImtiazEpu/pixelcanon
+/plugin install pixelcanon --marketplace imtiazepu/pixelcanon
 ```
 
 The same works from your terminal:
 
 ```bash
-claude plugin marketplace add ImtiazEpu/pixelcanon
+claude plugin marketplace add imtiazepu/pixelcanon
 claude plugin install pixelcanon@pixelcanon
 ```
 
@@ -51,7 +51,7 @@ To install it only for the current project and share it through the project's se
 Available in all your projects. On macOS, Linux, WSL or Git Bash:
 
 ```bash
-git clone https://github.com/ImtiazEpu/pixelcanon.git
+git clone https://github.com/imtiazepu/pixelcanon.git
 mkdir -p ~/.claude/skills
 cp -r pixelcanon/skills/pixelcanon ~/.claude/skills/
 ```
@@ -59,7 +59,7 @@ cp -r pixelcanon/skills/pixelcanon ~/.claude/skills/
 On Windows PowerShell:
 
 ```powershell
-git clone https://github.com/ImtiazEpu/pixelcanon.git
+git clone https://github.com/imtiazepu/pixelcanon.git
 New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
 Copy-Item -Recurse pixelcanon\skills\pixelcanon "$HOME\.claude\skills\"
 ```
@@ -69,7 +69,7 @@ Copy-Item -Recurse pixelcanon\skills\pixelcanon "$HOME\.claude\skills\"
 Available in one project. Run this from the project root:
 
 ```bash
-git clone https://github.com/ImtiazEpu/pixelcanon.git /tmp/pixelcanon
+git clone https://github.com/imtiazepu/pixelcanon.git /tmp/pixelcanon
 mkdir -p .claude/skills
 cp -r /tmp/pixelcanon/skills/pixelcanon .claude/skills/
 ```
@@ -155,4 +155,4 @@ rm -rf .claude/skills/pixelcanon     # project
 | `/pixelcanon` isn't found | With the plugin, the command is `/pixelcanon:pixelcanon` |
 | It's listed, but Claude doesn't use it | Call it directly, or mention UI, layout or design in your request |
 
-Still stuck? [Open an issue](https://github.com/ImtiazEpu/pixelcanon/issues) with your operating system and the output of `claude --version`.
+Still stuck? [Open an issue](https://github.com/imtiazepu/pixelcanon/issues) with your operating system and the output of `claude --version`.

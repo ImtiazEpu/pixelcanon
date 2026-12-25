@@ -104,4 +104,4 @@ Plugin users only receive an update when the version changes. For each release:
 
 ## Questions
 
-Open an [issue](https://github.com/ImtiazEpu/pixelcanon/issues). Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+Open an [issue](https://github.com/imtiazepu/pixelcanon/issues). Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
