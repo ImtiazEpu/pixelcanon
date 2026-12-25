@@ -34,6 +34,8 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Dark mode depth](skills/pixelcanon/references/dark-mode-depth.md) | Surface levels (incomplete, help welcome) |
 | [Empty space and focus](skills/pixelcanon/references/empty-space.md) | Density, emphasis, line length |
 | [Borders and dividers](skills/pixelcanon/references/borders.md) | When to use lines, opacity, insets, inputs |
+| [Share dialogs](skills/pixelcanon/references/share-dialogs.md) | Roles, pending invites, copy link, public access warnings |
+| [Clear differences](skills/pixelcanon/references/clear-differences.md) | Type, spacing and gray scales without near-duplicates |
 
 ## Install
 

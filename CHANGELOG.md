@@ -4,6 +4,13 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+## 1.2.0 - 2026-12-25
+
+### Added
+
+- Share dialogs topic: access sections, roles, pending invites and public link warnings
+- Clear differences topic: type, spacing and gray scales without near-duplicate values
+
 ## 1.1.1 - 2026-12-25
 
 ### Added

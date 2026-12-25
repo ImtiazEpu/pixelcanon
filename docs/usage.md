@@ -67,6 +67,8 @@ Fixing one topic at a time keeps each change easy to check.
 | Tables | `/pixelcanon check column alignment and lines in our tables` |
 | Toasts | `/pixelcanon audit our toasts for timing, stacking and accessibility` |
 | Borders | `/pixelcanon find borders we can replace with space or background` |
+| Sharing | `/pixelcanon review our share dialog for unclear access and roles` |
+| Consistency | `/pixelcanon find font sizes, gaps and grays that are almost the same` |
 | Text | `/pixelcanon check line length and headings on the blog template` |
 
 ## Use it with your own design system

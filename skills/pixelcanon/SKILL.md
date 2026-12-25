@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for avatars, shadows, page and content layout, form spacing, alignment, toasts, dark mode, empty space, borders and dividers. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for avatars, shadows, page and content layout, form spacing, alignment, toasts, dark mode, empty space, borders, share dialogs, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -31,8 +31,10 @@ In each file, "Rules" holds the core rules, and "Implementation notes" covers ac
 | Dark themes, surface colors | [dark-mode-depth.md](references/dark-mode-depth.md) (incomplete) |
 | Dashboards, density, focus, line length | [empty-space.md](references/empty-space.md) |
 | Borders, dividers, settings lists, table lines, inputs | [borders.md](references/borders.md) |
+| Share dialogs, invites, roles, public links | [share-dialogs.md](references/share-dialogs.md) |
+| Type scale, spacing scale, grays, near-duplicate values | [clear-differences.md](references/clear-differences.md) |
 
-For a full page or a general UI review, start with alignment, empty-space, form-spacing and borders, then add the topics for the components on the page.
+For a full page or a general UI review, start with clear-differences, alignment, empty-space, form-spacing and borders, then add the topics for the components on the page.
 
 ## Quick values
 
@@ -44,6 +46,7 @@ For a full page or a general UI review, start with alignment, empty-space, form-
 - Tables: text left, numbers right, no vertical lines.
 - Dividers: 6 to 8% opacity. Input borders: at least 3:1 contrast.
 - Avatars: 24, 32, 40 or 64px.
+- Close but not equal looks like a mistake: match values, or make them clearly different. Headings are at least 1.5x body, and gaps are equal or doubled.
 - Toasts: 4s plus 1s per 10 words, 3 at most.
 
 ## Reporting a review
