@@ -6,7 +6,7 @@ Find design problems in existing UI and rank them. **Read only: don't change any
 
 1. **Set the scope.** Use the path, page or component the user named. If they named nothing, list the main screens and audit the most used one or two. Say which you chose.
 2. **Learn the project's system.** Look for `DESIGN.md`, `CLAUDE.md`, token files, a Tailwind config or theme, and shared components. Its rules come before PixelCanon's.
-3. **Choose topics.** From the Topics table in `SKILL.md`, read only the files that match what's on the screen. Always include `screen-states.md` and `responsive-layouts.md` for a full screen.
+3. **Choose topics.** From the Topics table in `SKILL.md`, read only the files that match what's on the screen. Always include `color-contrast.md`, `screen-states.md` and `responsive-layouts.md` for a full screen.
 4. **Check the code.** Go through each topic's checklist. Resolve classes and tokens to real values before you compare them.
 5. **Look at the result** if you can run the app or have a screenshot. Check a phone width and dark mode too. If you can't, say the audit is from code only.
 6. **Verify each finding.** Open the file again and confirm the line and value. Drop anything you can't point to, and anything the project does on purpose.

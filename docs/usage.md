@@ -79,6 +79,7 @@ Or type `/pixelcanon` with a question. Claude reads only the topics your task ne
 | Color | `/pixelcanon count the accent elements on each screen and suggest what to make neutral` |
 | States | `/pixelcanon list the screens that have no empty or error state` |
 | Mobile | `/pixelcanon check the dashboard at 320px wide` |
+| Contrast | `/pixelcanon calculate the contrast of every gray text color` |
 | Balance | `/pixelcanon check whether the dashboard looks lopsided or top-heavy` |
 | Tables | `/pixelcanon check column alignment and lines in our tables` |
 | Status | `/pixelcanon make our status badges readable at a glance` |
