@@ -123,6 +123,8 @@ Or type `/pixelcanon` with a question. Claude reads only the topics your task ne
 | Resizable panels | `/pixelcanon make the sidebar divider safe to drag` |
 | Pull to refresh | `/pixelcanon review the pull to refresh gesture in the inbox` |
 | Bulk actions | `/pixelcanon make select all and bulk delete safer` |
+| Disabled buttons | `/pixelcanon find disabled buttons that don't explain why` |
+| Hover and touch | `/pixelcanon find actions that only appear on hover` |
 | Balance | `/pixelcanon check whether the dashboard looks lopsided or top-heavy` |
 | Tables | `/pixelcanon check column alignment and lines in our tables` |
 | Status | `/pixelcanon make our status badges readable at a glance` |

@@ -31,6 +31,7 @@ These follow [WCAG 2.2](https://www.w3.org/TR/WCAG22/): 1.4.10 Reflow (320px), 2
 
 ## How this fits with other topics
 
+- For hover on touch screens, see [hover-and-touch.md](hover-and-touch.md).
 - For side margins and line length, see [readable-text.md](readable-text.md).
 - For table rows on touch devices, see [table-density.md](table-density.md). For how to rebuild a table, see [tables-on-phones.md](tables-on-phones.md).
 

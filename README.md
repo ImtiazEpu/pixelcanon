@@ -80,6 +80,8 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Resizable panels](skills/pixelcanon/references/resizable-panels.md) | Grab area, limits, snapping shut, steady dragging, saved width |
 | [Pull to refresh](skills/pixelcanon/references/pull-to-refresh.md) | Clear distance, resistance, one indicator, live list |
 | [Bulk actions](skills/pixelcanon/references/bulk-actions.md) | Three-state header box, exact numbers, selection across pages, undo |
+| [Disabled buttons](skills/pixelcanon/references/disabled-buttons.md) | Enabled with an explanation, focus on the problem, busy state |
+| [Hover and touch](skills/pixelcanon/references/hover-and-touch.md) | Hover queries, visible main action, extras on touch, target size |
 | [Toast notifications](skills/pixelcanon/references/toasts.md) | Duration, position, stacking, Undo, accessibility |
 | [Instant feedback](skills/pixelcanon/references/instant-feedback.md) | Updating before the server replies, pending items, retries, rollback |
 | [Dark mode](skills/pixelcanon/references/dark-mode-depth.md) | Surfaces, text levels, calmer accents, lines, images |

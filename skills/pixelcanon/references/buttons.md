@@ -39,7 +39,7 @@ A small button with a larger tap area:
 
 - Use a real `<button>` for actions and a link for navigation. Set `type="button"` unless it submits a form.
 - Tap areas must not overlap. Leave 12px between stacked buttons that each extend by 6px.
-- Prefer leaving the button enabled and explaining the problem when it's pressed. Disable it only when the reason is simple and visible.
+- Prefer leaving the button enabled and explaining the problem when it's pressed. Disable it only when the reason is simple and visible. See [disabled-buttons.md](disabled-buttons.md).
 - A button with the `disabled` attribute can't get keyboard focus. If people need to find it and hear the reason, use `aria-disabled="true"` with `aria-describedby`, and block the action in code.
 - While loading, keep the accessible name and announce the state. For long or important actions, show text such as "Processing…".
 - Ignoring clicks in the browser isn't enough for payments or new records. The server needs to reject duplicates too. See [submit-once.md](submit-once.md).
