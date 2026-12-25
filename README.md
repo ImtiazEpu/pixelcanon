@@ -72,6 +72,7 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Data tables](skills/pixelcanon/references/data-tables.md) | Alignment, fixed context, empty cells, long text, row actions |
 | [Tables on phones](skills/pixelcanon/references/tables-on-phones.md) | Ranked columns, two-line rows, labels, container queries |
 | [Corner radius](skills/pixelcanon/references/corner-radius.md) | Scale, nested corners, pills, edges, rings, images |
+| [Notification badges](skills/pixelcanon/references/notification-badges.md) | 99+ cap, fixed corner, one signal, clearing, what gets a badge |
 | [Toast notifications](skills/pixelcanon/references/toasts.md) | Duration, position, stacking, Undo, accessibility |
 | [Instant feedback](skills/pixelcanon/references/instant-feedback.md) | Updating before the server replies, pending items, retries, rollback |
 | [Dark mode](skills/pixelcanon/references/dark-mode-depth.md) | Surfaces, text levels, calmer accents, lines, images |

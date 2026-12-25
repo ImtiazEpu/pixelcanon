@@ -4,6 +4,10 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+### Added
+
+- Notification badges topic: 99+ cap, fixed corner, one signal per row and clearing when seen
+
 ### Changed
 
 - Dark mode topic is now complete: near-black page, three text levels, calmer accents, see-through lines and images

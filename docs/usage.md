@@ -115,6 +115,7 @@ Or type `/pixelcanon` with a question. Claude reads only the topics your task ne
 | Data tables | `/pixelcanon fix alignment, empty cells and row actions in this table` |
 | Tables on phones | `/pixelcanon rebuild this table for phones` |
 | Corner radius | `/pixelcanon fix the nested corners on these cards` |
+| Notification badges | `/pixelcanon decide which menu items deserve a badge` |
 | Balance | `/pixelcanon check whether the dashboard looks lopsided or top-heavy` |
 | Tables | `/pixelcanon check column alignment and lines in our tables` |
 | Status | `/pixelcanon make our status badges readable at a glance` |
