@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for avatars, icons, shadows, page and content layout, form spacing, alignment, visual balance, toasts, dark mode, empty space, borders, table density, share dialogs, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for avatars, icons, shadows, page and content layout, spacing scale, form spacing, alignment, visual balance, toasts, dark mode, empty space, borders, table density, share dialogs, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -26,6 +26,7 @@ In each file, "Rules" holds the core rules, and "Implementation notes" covers ac
 | Icons, icon libraries, icon buttons, navigation icons | [icons.md](references/icons.md) |
 | Shadows, elevation, cards, menus, dialogs | [shadows.md](references/shadows.md) |
 | Landing pages, articles, headings, search results | [content-layout.md](references/content-layout.md) |
+| Any layout, spacing tokens, inconsistent gaps | [spacing-scale.md](references/spacing-scale.md) |
 | Forms, labels, captions, label and value rows | [form-spacing.md](references/form-spacing.md) |
 | Layout edges, grids, table column alignment | [alignment.md](references/alignment.md) |
 | Page composition, visual weight, lopsided layouts | [visual-balance.md](references/visual-balance.md) |
@@ -37,11 +38,12 @@ In each file, "Rules" holds the core rules, and "Implementation notes" covers ac
 | Share dialogs, invites, roles, public links | [share-dialogs.md](references/share-dialogs.md) |
 | Type scale, spacing scale, grays, near-duplicate values | [clear-differences.md](references/clear-differences.md) |
 
-For a full page or a general UI review, start with clear-differences, alignment, empty-space, form-spacing and borders, then add the topics for the components on the page.
+For a full page or a general UI review, start with spacing-scale, clear-differences, alignment, empty-space, form-spacing and borders, then add the topics for the components on the page.
 
 ## Quick values
 
-- Spacing: 8px grid. Label 8px from its field, 24px from the field above.
+- Spacing scale: 4, 8, 16, 24, 32 and 48px. Most screens need only 8, 16 and 32px.
+- Form spacing: Label 8px from its field, 24px from the field above.
 - Groups: space around is at least 2x the space inside.
 - Left edges: 1 main, 3 at most. Never 1 to 4px apart.
 - Balance: no half of the screen holds more than about 60% of the visual mass.

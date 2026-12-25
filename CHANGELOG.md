@@ -8,6 +8,7 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 - Visual balance topic: visual weight, accents as counterweights and the fold test
 - Icons topic: one set, matching strokes and a comparison of five free libraries
+- Spacing scale topic: one scale, three gaps per screen and the 8px grid check
 
 ## 1.3.0 - 2026-12-25
 

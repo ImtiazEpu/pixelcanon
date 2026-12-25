@@ -61,6 +61,7 @@ Fixing one topic at a time keeps each change easy to check.
 
 | You want to check | Ask |
 |---|---|
+| Spacing | `/pixelcanon list every off-scale gap and suggest the nearest step` |
 | Spacing in forms | `/pixelcanon check our forms for label and button spacing` |
 | Shadows | `/pixelcanon find every box-shadow and map it to card, menu or dialog` |
 | Icons | `/pixelcanon check for mixed icon sets and stroke widths` |
