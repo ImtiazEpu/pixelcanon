@@ -22,7 +22,7 @@ On one example screen, going from Comfortable to Dense shows 30 rows instead of 
 
 ## How this fits with other topics
 
-The three font sizes are only 1px apart. That doesn't break [clear-differences.md](clear-differences.md), because only one preset is on screen at a time. For column alignment, see [alignment.md](alignment.md). For table lines, see [borders.md](borders.md).
+The three font sizes are only 1px apart. That doesn't break [clear-differences.md](clear-differences.md), because only one preset is on screen at a time. For column alignment, see [alignment.md](alignment.md). For table lines, see [borders.md](borders.md). For cells, headers and row actions, see [data-tables.md](data-tables.md).
 
 ## Implementation notes
 

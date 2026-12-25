@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for design tokens, corner radius, avatars, icons, buttons, toolbars, shadows, page layout, fonts, typography, spacing, forms, text inputs, alignment, visual balance, color, contrast, gradients, toasts, instant feedback, loading skeletons, dark mode, screen states, responsive layouts, empty space, borders, status badges, overview cards, table density, share dialogs, team pages, payments, billing pages, blank pages and editors, search and filters, onboarding, permission prompts, charts, tree views, AI prompt inputs, checkout, voice messages, command palettes, selection controls, sheets and dialogs, view transitions, success states, kanban boards, cards, pricing, calendars, chat, landing pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for design tokens, avatars, icons, buttons, toolbars, shadows, page layout, fonts, typography, spacing, forms, text inputs, alignment, visual balance, color, contrast, gradients, toasts, instant feedback, skeletons, dark mode, screen states, responsive layouts, empty space, borders, status badges, overview cards, table density, share dialogs, team pages, payments, billing pages, blank pages and editors, search and filters, onboarding, permission prompts, charts, tree views, AI prompt inputs, checkout, voice messages, command palettes, selection controls, sheets and dialogs, view transitions, success states, kanban boards, cards, pricing, calendars, chat, landing pages, dense tools, dashboards, data tables, mobile tables, corner radius, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -89,6 +89,11 @@ For other UI work, such as a small fix, use the steps above.
 | Week and day views, scheduling, booking | [calendars.md](references/calendars.md) |
 | Team chat, messaging, comments | [chat-threads.md](references/chat-threads.md) |
 | Home pages, hero sections, pages that look generated | [landing-pages.md](references/landing-pages.md) |
+| Issue trackers, admin tools, all-day apps | [dense-tools.md](references/dense-tools.md) |
+| KPI cards, analytics home, dashboards that look generated | [dashboards.md](references/dashboards.md) |
+| Table cells, sorting, fixed columns, row actions | [data-tables.md](references/data-tables.md) |
+| Tables in narrow spaces | [tables-on-phones.md](references/tables-on-phones.md) |
+| Border radius, nested corners, rings | [corner-radius.md](references/corner-radius.md) |
 | Near-duplicate sizes, gaps and grays | [clear-differences.md](references/clear-differences.md) |
 
 For a full page or a general UI review, start with color-contrast, type-scale, spacing-scale, color-balance, clear-differences, alignment, empty-space, form-spacing, borders, screen-states and responsive-layouts, then add the topics for the components on the page.
@@ -144,4 +149,9 @@ For a full page or a general UI review, start with color-contrast, type-scale, s
 - Calendars: open at now, a 3px stripe with a 10% tint, 60px an hour, and overlapping events side by side.
 - Chat: group within 2 minutes, 4px inside and 16px between groups, and never move the list while people read.
 - Landing pages: an outcome headline, the real product, one main button, and proof that's never invented.
+- Dense tools: 13px text, 32px rows, one accent, 80ms hover and 150ms at most.
+- Dashboards: one main figure, no icon tiles or gradients, and every change names its comparison.
+- Table cells: a dash for missing, never cut numbers, and row actions on hover, focus and touch.
+- Tables on phones: identity, value and state in two lines, with the rest one tap away.
+- Radius: 4, 8, 12, 16px or full. Inner = outer - padding, ring = radius + gap, square on an edge.
 - Toasts: 4s plus 1s per 10 words, 3 at most.

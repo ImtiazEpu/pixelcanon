@@ -4,6 +4,16 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+## 1.14.0 - 2026-12-25
+
+### Added
+
+- Dense tools topic: dense rows, lines instead of shadows, one color, fast response and exact alignment
+- Dashboards topic: one main figure, a flat accent, shadows only on floating parts and useful titles
+- Data tables topic: alignment, one line per row, fixed name and header, empty cells and row actions
+- Tables on phones topic: ranked columns, two-line rows, labels, details in place and container queries
+- Corner radius topic: a scale, nested corners, pills, edges, rings and images
+
 ## 1.13.0 - 2026-12-25
 
 ### Added

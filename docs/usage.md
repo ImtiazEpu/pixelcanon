@@ -110,6 +110,11 @@ Or type `/pixelcanon` with a question. Claude reads only the topics your task ne
 | Calendars | `/pixelcanon fix overlapping events in the week view` |
 | Chat threads | `/pixelcanon group messages and stop the list from jumping` |
 | Landing pages | `/pixelcanon make this landing page look less generic` |
+| Dense tools | `/pixelcanon make this admin tool denser without losing clarity` |
+| Dashboards | `/pixelcanon make this dashboard look less generic` |
+| Data tables | `/pixelcanon fix alignment, empty cells and row actions in this table` |
+| Tables on phones | `/pixelcanon rebuild this table for phones` |
+| Corner radius | `/pixelcanon fix the nested corners on these cards` |
 | Balance | `/pixelcanon check whether the dashboard looks lopsided or top-heavy` |
 | Tables | `/pixelcanon check column alignment and lines in our tables` |
 | Status | `/pixelcanon make our status badges readable at a glance` |

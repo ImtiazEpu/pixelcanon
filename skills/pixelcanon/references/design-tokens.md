@@ -67,6 +67,7 @@ Every text pair in this set is at least 4.9:1 in both themes, including `--on-pr
 - For values, use [type-scale.md](type-scale.md), [spacing-scale.md](spacing-scale.md) and [shadows.md](shadows.md). Add dialog shadows and a 48px step when you need them.
 - In dark mode, add a lighter surface for popovers and a light top edge. See [dark-mode-depth.md](dark-mode-depth.md).
 - For how much of each color to use, see [color-balance.md](color-balance.md). Status colors are extra roles, as in [status-badges.md](status-badges.md).
+- For the radius scale, rings and edges, see [corner-radius.md](corner-radius.md).
 
 ## Implementation notes
 

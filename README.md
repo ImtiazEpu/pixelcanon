@@ -67,6 +67,11 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Calendars](skills/pixelcanon/references/calendars.md) | Opens at now, stripes, overlaps, duration, all-day row |
 | [Chat threads](skills/pixelcanon/references/chat-threads.md) | Grouping, dates, sending, scrolling, typing |
 | [Landing pages](skills/pixelcanon/references/landing-pages.md) | Outcome headline, real product, one action, real proof |
+| [Dense tools](skills/pixelcanon/references/dense-tools.md) | Small rows, lines, one color, fast response, alignment |
+| [Dashboards](skills/pixelcanon/references/dashboards.md) | One main figure, flat accent, useful titles, clear changes |
+| [Data tables](skills/pixelcanon/references/data-tables.md) | Alignment, fixed context, empty cells, long text, row actions |
+| [Tables on phones](skills/pixelcanon/references/tables-on-phones.md) | Ranked columns, two-line rows, labels, container queries |
+| [Corner radius](skills/pixelcanon/references/corner-radius.md) | Scale, nested corners, pills, edges, rings, images |
 | [Toast notifications](skills/pixelcanon/references/toasts.md) | Duration, position, stacking, Undo, accessibility |
 | [Instant feedback](skills/pixelcanon/references/instant-feedback.md) | Updating before the server replies, pending items, retries, rollback |
 | [Dark mode depth](skills/pixelcanon/references/dark-mode-depth.md) | Surface levels, light edges (incomplete, help welcome) |
