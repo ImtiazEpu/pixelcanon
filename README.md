@@ -54,6 +54,10 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Charts](skills/pixelcanon/references/charts.md) | Zero baseline, one accent, direct labels, notes on spikes |
 | [Tree views](skills/pixelcanon/references/tree-views.md) | Indent, guide lines, keyboard, loading, drag and drop |
 | [Prompt inputs](skills/pixelcanon/references/prompt-inputs.md) | AI chat box states, growing field, uploads, Send and Stop |
+| [Checkout](skills/pixelcanon/references/checkout.md) | Visible total, card brand, error timing, wallets first, one column |
+| [Voice messages](skills/pixelcanon/references/voice-messages.md) | Recording feedback, cancel line, lock, silence, playback |
+| [Command palettes](skills/pixelcanon/references/command-palettes.md) | Saved results first, action bar, action list, background blur |
+| [Selection controls](skills/pixelcanon/references/selection-controls.md) | Switch, checkbox, radio, dropdown or segmented control |
 | [Toast notifications](skills/pixelcanon/references/toasts.md) | Duration, position, stacking, Undo, accessibility |
 | [Instant feedback](skills/pixelcanon/references/instant-feedback.md) | Updating before the server replies, pending items, retries, rollback |
 | [Dark mode depth](skills/pixelcanon/references/dark-mode-depth.md) | Surface levels, light edges (incomplete, help welcome) |

@@ -97,6 +97,10 @@ Or type `/pixelcanon` with a question. Claude reads only the topics your task ne
 | Charts | `/pixelcanon check the dashboard charts for misleading axes` |
 | Tree views | `/pixelcanon make the folder tree work with the keyboard` |
 | Prompt inputs | `/pixelcanon add the missing states to the chat box` |
+| Checkout | `/pixelcanon review the checkout form` |
+| Voice messages | `/pixelcanon add a voice note button with cancel and lock` |
+| Command palettes | `/pixelcanon make the Cmd+K menu feel instant` |
+| Selection controls | `/pixelcanon check that every settings control matches what it does` |
 | Balance | `/pixelcanon check whether the dashboard looks lopsided or top-heavy` |
 | Tables | `/pixelcanon check column alignment and lines in our tables` |
 | Status | `/pixelcanon make our status badges readable at a glance` |

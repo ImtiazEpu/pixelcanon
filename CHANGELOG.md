@@ -4,6 +4,19 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+## 1.11.0 - 2026-12-25
+
+### Added
+
+- Checkout topic: visible total, early card brand, wallets first and one column
+- Voice messages topic: recording feedback, cancel line, lock, silence warning and playback
+- Command palettes topic: saved results first, a thin loading line, an action bar and shortcuts
+- Selection controls topic: which control to use, mixed state and whole-row targets
+
+### Changed
+
+- Text inputs topic: a submit button that stays in place, error summaries, autofill styling and why codes aren't `type="number"`
+
 ## 1.10.0 - 2026-12-25
 
 ### Added

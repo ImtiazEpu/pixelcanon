@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for design tokens, corner radius, avatars, icons, buttons, toolbars, shadows, page and content layout, font choice, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, loading skeletons, dark mode, screen states, responsive layouts, empty space, borders, status badges, overview cards, table density, share dialogs, team member pages, money and payment screens, free UI fonts, billing pages, blank pages and editors, search and filters, onboarding, permission prompts, charts, tree views, AI prompt inputs, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for design tokens, corner radius, avatars, icons, buttons, toolbars, shadows, page and content layout, font choice, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, loading skeletons, dark mode, screen states, responsive layouts, empty space, borders, status badges, overview cards, table density, share dialogs, team member pages, money and payment screens, free UI fonts, billing pages, blank pages and editors, search and filters, onboarding, permission prompts, charts, tree views, AI prompt inputs, checkout, voice messages, command palettes, selection controls, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -76,6 +76,10 @@ For other UI work, such as a small fix, use the steps above.
 | Bar and line charts, trends, reports | [charts.md](references/charts.md) |
 | File explorers, folders, nested lists | [tree-views.md](references/tree-views.md) |
 | AI chat boxes, message composers, attachments | [prompt-inputs.md](references/prompt-inputs.md) |
+| Payment forms, card fields, order summaries | [checkout.md](references/checkout.md) |
+| Voice notes, audio recording and playback | [voice-messages.md](references/voice-messages.md) |
+| Cmd+K menus, launchers, quick search | [command-palettes.md](references/command-palettes.md) |
+| Switches, checkboxes, radio buttons, dropdowns, settings | [selection-controls.md](references/selection-controls.md) |
 | Near-duplicate sizes, gaps and grays | [clear-differences.md](references/clear-differences.md) |
 
 For a full page or a general UI review, start with color-contrast, type-scale, spacing-scale, color-balance, clear-differences, alignment, empty-space, form-spacing, borders, screen-states and responsive-layouts, then add the topics for the components on the page.
@@ -118,4 +122,8 @@ For a full page or a general UI review, start with color-contrast, type-scale, s
 - Charts: bars start at 0, one accent, labels at the line ends, and 5 series at most.
 - Trees: 16px per level, a guide line per open folder, and full keyboard control.
 - Prompt boxes: a ring around the whole box, uploads in place, and Send becomes Stop.
+- Checkout: total always in view, wallets first, one column, and the amount on the Pay button.
+- Voice messages: feedback outside the thumb, a cancel line, a lock, and a way to record without holding.
+- Command palettes: saved results at once, a thin loading line, and a bar that says what Enter does.
+- Controls: a switch acts now, a checkbox waits for Save, radios up to 5, segments for 2 to 4.
 - Toasts: 4s plus 1s per 10 words, 3 at most.
