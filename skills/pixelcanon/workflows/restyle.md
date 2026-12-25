@@ -20,7 +20,7 @@ If a problem needs a change like that, list it under "Not changed" at the end.
    4. Lines and depth: `borders.md`, `shadows.md`, `dark-mode-depth.md`
    5. Balance and emphasis: `visual-balance.md`, `empty-space.md`, `clear-differences.md`
 3. **List the changes** before you make them: what, where, old value and new value. For more than a few files, wait for the user to agree.
-4. **Apply them with tokens.** Use an existing token when one is close. Add one only when nothing fits.
+4. **Apply them with tokens.** Use an existing token when one is close. Add one only when nothing fits. See `design-tokens.md`.
 5. **Check that it still works.** Run the project's tests or type check if it has them. Look at every state, a phone width and dark mode.
 
 ## Finish

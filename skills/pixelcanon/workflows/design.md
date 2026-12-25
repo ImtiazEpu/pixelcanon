@@ -21,4 +21,4 @@ Plan a new screen or component, agree on it, then build it.
 
 Say what you built, which assumptions you made, and what still needs real data or a decision. Keep it short.
 
-If the project has no design system, use its existing colors and fonts, and offer to write a `DESIGN.md`. Don't create one unless the user agrees.
+If the project has no design system, use its existing colors and fonts, and offer to write a `DESIGN.md`. If it has no tokens either, offer the starter set in `design-tokens.md`. Don't create either unless the user agrees.

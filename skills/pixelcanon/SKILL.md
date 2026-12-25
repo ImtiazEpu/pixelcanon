@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for avatars, icons, toolbars, shadows, page and content layout, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, dark mode, screen states, responsive layouts, empty space, borders, status badges, table density, share dialogs, team member pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for design tokens, corner radius, avatars, icons, toolbars, shadows, page and content layout, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, dark mode, screen states, responsive layouts, empty space, borders, status badges, table density, share dialogs, team member pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -35,6 +35,7 @@ For other UI work, such as a small fix, use the steps above.
 
 | Working on | Read |
 |---|---|
+| New design systems, theme files, hardcoded values, corner radius | [design-tokens.md](references/design-tokens.md) |
 | Avatars, member lists, presence dots, avatar stacks | [avatars.md](references/avatars.md) |
 | Icons, icon libraries, icon buttons, navigation icons | [icons.md](references/icons.md) |
 | Toolbars, menus, editors, too many options | [toolbars.md](references/toolbars.md) |
@@ -67,6 +68,7 @@ For a full page or a general UI review, start with color-contrast, type-scale, s
 
 ## Quick values
 
+- Tokens: name colors by role, such as `--primary`. Nested corners: outer radius = inner radius + padding.
 - Spacing scale: 4, 8, 16, 24, 32 and 48px. Most screens need only 8, 16 and 32px.
 - Form spacing: label 8px from its field, 24px from the field above.
 - Inputs: visible label, 44px tall, 16px text, 2px focus ring with a 2px offset, errors after leaving the field.
