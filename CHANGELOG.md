@@ -7,6 +7,7 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 ### Added
 
 - Visual balance topic: visual weight, accents as counterweights and the fold test
+- Icons topic: one set, matching strokes and a comparison of five free libraries
 
 ## 1.3.0 - 2026-12-25
 

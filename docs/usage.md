@@ -63,6 +63,7 @@ Fixing one topic at a time keeps each change easy to check.
 |---|---|
 | Spacing in forms | `/pixelcanon check our forms for label and button spacing` |
 | Shadows | `/pixelcanon find every box-shadow and map it to card, menu or dialog` |
+| Icons | `/pixelcanon check for mixed icon sets and stroke widths` |
 | Alignment | `/pixelcanon count the left edges on the profile page` |
 | Balance | `/pixelcanon check whether the dashboard looks lopsided or top-heavy` |
 | Tables | `/pixelcanon check column alignment and lines in our tables` |
