@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for avatars, icons, shadows, page and content layout, type scale, readable text, spacing scale, form spacing, alignment, visual balance, toasts, instant feedback, dark mode, empty space, borders, status badges, table density, share dialogs, team member pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for avatars, icons, shadows, page and content layout, type scale, readable text, spacing scale, form spacing, alignment, visual balance, color balance, toasts, instant feedback, dark mode, empty space, borders, status badges, table density, share dialogs, team member pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -32,6 +32,7 @@ In each file, "Rules" holds the core rules, and "Implementation notes" covers ac
 | Forms, labels, captions, label and value rows | [form-spacing.md](references/form-spacing.md) |
 | Layout edges, grids, table column alignment | [alignment.md](references/alignment.md) |
 | Page composition, visual weight, lopsided layouts | [visual-balance.md](references/visual-balance.md) |
+| Palettes, accent colors, tinted grays, busy screens | [color-balance.md](references/color-balance.md) |
 | Toasts, snackbars, Undo, temporary messages | [toasts.md](references/toasts.md) |
 | Likes, toggles, pending states, slow requests, offline changes | [instant-feedback.md](references/instant-feedback.md) |
 | Dark themes, surface colors | [dark-mode-depth.md](references/dark-mode-depth.md) (incomplete) |
@@ -43,7 +44,7 @@ In each file, "Rules" holds the core rules, and "Implementation notes" covers ac
 | Team settings, member lists, seats, invites, roles | [team-members.md](references/team-members.md) |
 | Near-duplicate sizes, gaps and grays | [clear-differences.md](references/clear-differences.md) |
 
-For a full page or a general UI review, start with type-scale, spacing-scale, clear-differences, alignment, empty-space, form-spacing and borders, then add the topics for the components on the page.
+For a full page or a general UI review, start with type-scale, spacing-scale, color-balance, clear-differences, alignment, empty-space, form-spacing and borders, then add the topics for the components on the page.
 
 ## Quick values
 
@@ -51,6 +52,7 @@ For a full page or a general UI review, start with type-scale, spacing-scale, cl
 - Form spacing: label 8px from its field, 24px from the field above.
 - Groups: space around is at least 2x the space inside.
 - Left edges: 1 main, 3 at most. Never 1 to 4px apart.
+- Color: about 60% neutral, 30% surfaces and 10% accent, with three accent elements at most.
 - Balance: no half of the screen holds more than about 60% of the visual mass.
 - Shadows: straight down, blur is twice the drop. Card `0 4px 8px`, menu `0 12px 24px`, dialog `0 24px 48px`.
 - Type scale: 16, 20, 25, 31 and 39px, 5 sizes at most, weights 400 and 600.

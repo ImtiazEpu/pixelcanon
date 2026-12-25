@@ -66,6 +66,7 @@ Fixing one topic at a time keeps each change easy to check.
 | Shadows | `/pixelcanon find every box-shadow and map it to card, menu or dialog` |
 | Icons | `/pixelcanon check for mixed icon sets and stroke widths` |
 | Alignment | `/pixelcanon count the left edges on the profile page` |
+| Color | `/pixelcanon count the accent elements on each screen and suggest what to make neutral` |
 | Balance | `/pixelcanon check whether the dashboard looks lopsided or top-heavy` |
 | Tables | `/pixelcanon check column alignment and lines in our tables` |
 | Status | `/pixelcanon make our status badges readable at a glance` |

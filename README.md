@@ -35,6 +35,7 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [White space and grouping](skills/pixelcanon/references/form-spacing.md) | Labels, section headings, captions, form buttons |
 | [Alignment](skills/pixelcanon/references/alignment.md) | Left edges, 8px grid, table columns |
 | [Visual balance](skills/pixelcanon/references/visual-balance.md) | Visual weight, accents as counterweights, fold test |
+| [Color balance](skills/pixelcanon/references/color-balance.md) | 60/30/10, accent count, tinted grays, blur test |
 | [Toast notifications](skills/pixelcanon/references/toasts.md) | Duration, position, stacking, Undo, accessibility |
 | [Instant feedback](skills/pixelcanon/references/instant-feedback.md) | Updating before the server replies, pending items, retries, rollback |
 | [Dark mode depth](skills/pixelcanon/references/dark-mode-depth.md) | Surface levels (incomplete, help welcome) |

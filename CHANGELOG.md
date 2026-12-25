@@ -9,6 +9,7 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 - Type scale topic: one ratio, five sizes, line height and two weights
 - Status badges topic: four meanings, tints, icons, labels and size
 - Instant feedback topic: updating before the server replies, pending items, retries and rollback
+- Color balance topic: 60/30/10, accent count, tinted grays and the blur test
 
 ## 1.4.0 - 2026-12-25
 
