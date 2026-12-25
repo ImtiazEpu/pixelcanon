@@ -75,6 +75,7 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Notification badges](skills/pixelcanon/references/notification-badges.md) | 99+ cap, fixed corner, one signal, clearing, what gets a badge |
 | [Number formatting](skills/pixelcanon/references/number-formatting.md) | Equal-width digits, short and exact values, times, currency |
 | [Submit once](skills/pixelcanon/references/submit-once.md) | Double taps, idempotency keys, clear results, no timers |
+| [Copy buttons](skills/pixelcanon/references/copy-buttons.md) | Honest confirmation, reset, raw value, announcement, failure |
 | [Toast notifications](skills/pixelcanon/references/toasts.md) | Duration, position, stacking, Undo, accessibility |
 | [Instant feedback](skills/pixelcanon/references/instant-feedback.md) | Updating before the server replies, pending items, retries, rollback |
 | [Dark mode](skills/pixelcanon/references/dark-mode-depth.md) | Surfaces, text levels, calmer accents, lines, images |

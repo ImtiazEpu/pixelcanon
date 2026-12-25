@@ -4,6 +4,10 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+### Added
+
+- Copy buttons topic: confirming only real copies, a 2 second reset, raw values and announcements
+
 ## 1.15.0 - 2026-12-25
 
 ### Added

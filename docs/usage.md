@@ -118,6 +118,7 @@ Or type `/pixelcanon` with a question. Claude reads only the topics your task ne
 | Notification badges | `/pixelcanon decide which menu items deserve a badge` |
 | Number formatting | `/pixelcanon fix how numbers and dates are shown in this table` |
 | Submit once | `/pixelcanon make sure a double tap can't charge twice` |
+| Copy buttons | `/pixelcanon check that every copy button handles failure` |
 | Balance | `/pixelcanon check whether the dashboard looks lopsided or top-heavy` |
 | Tables | `/pixelcanon check column alignment and lines in our tables` |
 | Status | `/pixelcanon make our status badges readable at a glance` |
