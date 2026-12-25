@@ -1,61 +1,70 @@
 # Usage guide
 
-The examples use `/pixelcanon`, the command for a manual install. If you installed the plugin, type `/pixelcanon:pixelcanon` instead.
+The examples use the commands for a manual install, such as `/pixelcanon audit`. With the plugin, type `/pixelcanon:audit`, `/pixelcanon:design`, `/pixelcanon:review` or `/pixelcanon:restyle`, and `/pixelcanon:pixelcanon` for anything else.
 
-## Two ways to use the skill
+## The four commands
 
-**Automatically.** Ask for UI work as usual. Claude loads the skill when your request matches it:
+| Command | What it does | What you get |
+|---|---|---|
+| `audit` | Checks existing UI against the matching topics | A ranked table: blocker, major, minor. No files changed |
+| `design` | Reads your project, asks at most three questions, shows a plan, then builds | A plan, then a screen with all its states |
+| `review` | Checks only the UI you changed | A verdict and specific fixes. No files changed |
+| `restyle` | Improves spacing, type, color and depth | A list of changes, then a before and after table |
+
+### Audit
+
+```text
+/pixelcanon audit the dashboard
+```
+
+| Severity | Location | Problem | Now | Suggested | Topic |
+|---|---|---|---|---|---|
+| Major | `SignupForm.tsx:24` | Error shows while typing | `onChange` | Validate on blur | text-inputs |
+| Minor | `Menu.css:8` | Shadow falls sideways | `-4px 6px 10px` | Menu shadow token | shadows |
+
+You can attach a screenshot too. Values read from an image are estimates, so point Claude to the code when you need exact ones.
+
+Then fix what you agree with, one topic at a time:
+
+```text
+Fix the blockers and the shadow issues. Leave the rest.
+```
+
+### Design
+
+Name the screen, who uses it and any limits:
+
+```text
+/pixelcanon design a sign-up form with name, email and password. Mobile first.
+```
+
+For a new screen, Claude shows a plan and waits for your answer. Small components are built right away.
+
+### Review
+
+Run it before you open or merge a pull request. With nothing after the command, it compares your branch with the default branch:
+
+```text
+/pixelcanon review
+```
+
+### Restyle
+
+```text
+/pixelcanon restyle the settings page
+```
+
+It keeps logic, copy and brand colors as they are. Anything that needs a bigger change is listed under "Not changed".
+
+## Without a command
+
+Ask for UI work as usual, and Claude loads the skill when your request matches it:
 
 ```text
 Build a settings page with profile, notifications and billing sections
 ```
 
-**Directly.** Type its name, then what you want. Use this when you want to be sure it's used:
-
-```text
-/pixelcanon review src/pages/Settings.tsx
-```
-
-Claude reads the topic files your task needs, not all of them.
-
-## Build something new
-
-Name the component, the framework and any limits:
-
-```text
-/pixelcanon build a toast component in React and Tailwind, using our existing color tokens
-```
-
-```text
-/pixelcanon create a sign-up form with name, email and password. Mobile first.
-```
-
-## Review existing UI
-
-A review reports problems and doesn't change your code:
-
-```text
-/pixelcanon review the dashboard and list what to fix
-```
-
-Each issue gives the location, rule, current value and suggested value. For example:
-
-| Location | Rule | Now | Suggested |
-|---|---|---|---|
-| `SignupForm.tsx:24` | Label spacing | 16px above and below | 24px above, 8px below |
-| `Menu.css:8` | One light source | `-4px 6px 10px` | `0 12px 24px` |
-
-You can also attach a screenshot. Values read from an image are estimates, so point Claude to the code when you need exact ones.
-
-## Fix what the review found
-
-Ask in the same session:
-
-```text
-Fix the label spacing and shadow issues. Leave the rest.
-```
-
-Fixing one topic at a time keeps each change easy to check.
+Or type `/pixelcanon` with a question. Claude reads only the topics your task needs.
 
 ## Focus on one topic
 
@@ -68,6 +77,8 @@ Fixing one topic at a time keeps each change easy to check.
 | Icons | `/pixelcanon check for mixed icon sets and stroke widths` |
 | Alignment | `/pixelcanon count the left edges on the profile page` |
 | Color | `/pixelcanon count the accent elements on each screen and suggest what to make neutral` |
+| States | `/pixelcanon list the screens that have no empty or error state` |
+| Mobile | `/pixelcanon check the dashboard at 320px wide` |
 | Balance | `/pixelcanon check whether the dashboard looks lopsided or top-heavy` |
 | Tables | `/pixelcanon check column alignment and lines in our tables` |
 | Status | `/pixelcanon make our status badges readable at a glance` |

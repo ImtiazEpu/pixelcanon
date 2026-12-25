@@ -7,7 +7,7 @@ There are two ways to install PixelCanon in Claude Code. Use one of them, not bo
 | Best for | Most people | Editing the rules, or committing them to a project |
 | Installs with | Two commands in Claude Code | Git clone and copy |
 | Updates with | Two commands | Pull and copy again |
-| Command | `/pixelcanon:pixelcanon` | `/pixelcanon` |
+| Commands | `/pixelcanon:audit`, `:design`, `:review`, `:restyle` | `/pixelcanon audit`, `design`, `review`, `restyle` |
 
 You need [Claude Code](https://code.claude.com/docs/en/overview). Both options also need Git. The skill is plain Markdown and runs no scripts.
 

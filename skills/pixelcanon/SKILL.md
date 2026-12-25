@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for avatars, icons, shadows, page and content layout, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, toasts, instant feedback, dark mode, empty space, borders, status badges, table density, share dialogs, team member pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for avatars, icons, shadows, page and content layout, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, toasts, instant feedback, dark mode, screen states, responsive layouts, empty space, borders, status badges, table density, share dialogs, team member pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -17,6 +17,19 @@ Concrete UI rules with exact values. Use them as defaults when building UI and a
 Order of priority when rules conflict: the user's request, then the project's own design system, then accessibility requirements, then these references. Accessibility comes before a project style when the style would make the UI unusable; say so when that happens.
 
 In each file, "Rules" holds the core rules, and "Implementation notes" covers accessibility, responsive and edge-case advice.
+
+## Workflows
+
+When the request matches one of these, or starts with its name, read that file and follow it. For example, `/pixelcanon audit src/pages/Settings.tsx`.
+
+| Request | Follow |
+|---|---|
+| `audit`: find problems in existing UI | [audit.md](workflows/audit.md) |
+| `design`: plan and build a new screen or component | [design.md](workflows/design.md) |
+| `review`: check UI changes before merging | [review.md](workflows/review.md) |
+| `restyle`: improve the look without changing behavior | [restyle.md](workflows/restyle.md) |
+
+For other UI work, such as a small fix, use the steps above.
 
 ## Topics
 
@@ -37,6 +50,8 @@ In each file, "Rules" holds the core rules, and "Implementation notes" covers ac
 | Toasts, snackbars, Undo, temporary messages | [toasts.md](references/toasts.md) |
 | Likes, toggles, pending states, slow requests, offline changes | [instant-feedback.md](references/instant-feedback.md) |
 | Dark themes, surface colors | [dark-mode-depth.md](references/dark-mode-depth.md) (incomplete) |
+| Loading, empty, error, offline and no-access states | [screen-states.md](references/screen-states.md) |
+| Phones, breakpoints, touch targets, tables on small screens | [responsive-layouts.md](references/responsive-layouts.md) |
 | Dashboards, density, focus, line length | [empty-space.md](references/empty-space.md) |
 | Borders, dividers, settings lists, table lines, inputs | [borders.md](references/borders.md) |
 | Status badges, state labels, status columns | [status-badges.md](references/status-badges.md) |
@@ -45,7 +60,7 @@ In each file, "Rules" holds the core rules, and "Implementation notes" covers ac
 | Team settings, member lists, seats, invites, roles | [team-members.md](references/team-members.md) |
 | Near-duplicate sizes, gaps and grays | [clear-differences.md](references/clear-differences.md) |
 
-For a full page or a general UI review, start with type-scale, spacing-scale, color-balance, clear-differences, alignment, empty-space, form-spacing and borders, then add the topics for the components on the page.
+For a full page or a general UI review, start with type-scale, spacing-scale, color-balance, clear-differences, alignment, empty-space, form-spacing, borders, screen-states and responsive-layouts, then add the topics for the components on the page.
 
 ## Quick values
 
@@ -66,8 +81,5 @@ For a full page or a general UI review, start with type-scale, spacing-scale, co
 - Close but not equal looks like a mistake: match values, or make them clearly different. Headings are at least 1.5x body, and gaps are equal or doubled.
 - Status badges: 4 colors at most, a 12% tint, an icon, 22px high with 12px text.
 - Instant feedback: update safe actions before the server replies. Never do this for payments or permanent deletion.
+- States: design loading, empty, error and success. Layouts work at 320px wide.
 - Toasts: 4s plus 1s per 10 words, 3 at most.
-
-## Reporting a review
-
-List each issue with its location, the rule it breaks, the current value and the suggested value. Put issues that block or confuse users first. Don't change code during a review unless asked.

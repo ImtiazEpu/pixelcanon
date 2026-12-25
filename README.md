@@ -40,6 +40,8 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Toast notifications](skills/pixelcanon/references/toasts.md) | Duration, position, stacking, Undo, accessibility |
 | [Instant feedback](skills/pixelcanon/references/instant-feedback.md) | Updating before the server replies, pending items, retries, rollback |
 | [Dark mode depth](skills/pixelcanon/references/dark-mode-depth.md) | Surface levels, light edges (incomplete, help welcome) |
+| [Screen states](skills/pixelcanon/references/screen-states.md) | Loading, empty, error, partial, no access |
+| [Responsive layouts](skills/pixelcanon/references/responsive-layouts.md) | 320px, touch targets, tables and menus on phones |
 | [Empty space and focus](skills/pixelcanon/references/empty-space.md) | Density, emphasis, line length |
 | [Borders and dividers](skills/pixelcanon/references/borders.md) | When to use lines, opacity, insets, inputs |
 | [Status badges](skills/pixelcanon/references/status-badges.md) | Four meanings, tints, icons, labels, size |
@@ -95,21 +97,25 @@ The [installation guide](docs/installation.md) covers Windows, updates, removal,
 
 ## Usage
 
-Claude Code can load the skill by itself when you work on UI. To call it directly, use the command for your install:
+Claude Code can load the rules by itself when you work on UI. For a specific job, use one of the four commands:
 
-| Installed with | Command |
-|---|---|
-| Plugin marketplace | `/pixelcanon:pixelcanon` |
-| Manual install | `/pixelcanon` |
+| Job | Plugin | Manual install | Changes files? |
+|---|---|---|---|
+| Find and rank problems | `/pixelcanon:audit` | `/pixelcanon audit` | No |
+| Plan and build something new | `/pixelcanon:design` | `/pixelcanon design` | Yes |
+| Check a branch before merging | `/pixelcanon:review` | `/pixelcanon review` | No |
+| Improve the look, keep the behavior | `/pixelcanon:restyle` | `/pixelcanon restyle` | Yes |
 
-For example:
+Add what you want to work on:
 
 ```text
-/pixelcanon:pixelcanon review the settings page and list what to fix
-/pixelcanon:pixelcanon build a toast component for this project
+/pixelcanon:audit src/pages/Settings.tsx
+/pixelcanon:design an invoice list with search and filters
+/pixelcanon:review
+/pixelcanon:restyle the pricing page
 ```
 
-A review lists each issue with its location, the rule, the current value and a suggested value. It doesn't change code unless you ask.
+For anything else, ask in your own words with `/pixelcanon:pixelcanon` (plugin) or `/pixelcanon` (manual install).
 
 The [usage guide](docs/usage.md) has more prompts, and shows how to combine the skill with your own design system.
 
@@ -121,9 +127,12 @@ pixelcanon/
 │   ├── marketplace.json      Lets Claude Code add this repository as a marketplace
 │   └── plugin.json           Plugin name, version and details
 ├── skills/
-│   └── pixelcanon/
-│       ├── SKILL.md          When to use the skill, topic index, quick values
-│       └── references/       One file per topic, read only when needed
+│   ├── pixelcanon/
+│   │   ├── SKILL.md          When to use the skill, workflows, topic index, quick values
+│   │   ├── workflows/        Steps for audit, design, review and restyle
+│   │   └── references/       One file per topic, read only when needed
+│   └── audit/, design/, review/, restyle/
+│                             Plugin commands that start each workflow
 ├── assets/                   Logo, icon and social preview
 ├── docs/
 │   ├── installation.md       Install, update, uninstall, troubleshoot
