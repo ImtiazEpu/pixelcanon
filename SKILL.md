@@ -1,0 +1,51 @@
+---
+name: pixelcanon
+description: UI design rules with exact values for avatars, shadows, page and content layout, form spacing, alignment, toasts, dark mode, empty space, borders and dividers. Use when building, styling, reviewing or auditing any web or app UI.
+---
+
+# PixelCanon
+
+Concrete UI rules with exact values. Use them as defaults when building UI and as a checklist when reviewing it.
+
+## How to use
+
+1. Find the topics the work touches in the table below.
+2. Read only those reference files before writing or reviewing UI code.
+3. Apply the rules using the project's existing tokens, components and framework. Don't add a parallel system.
+4. Before finishing, run through the checklist in each file you read.
+
+Order of priority when rules conflict: the user's request, then the project's own design system, then accessibility requirements, then these references. Accessibility comes before a project style when the style would make the UI unusable; say so when that happens.
+
+In each file, "Rules" holds the core rules, and "Implementation notes" covers accessibility, responsive and edge-case advice.
+
+## Topics
+
+| Working on | Read |
+|---|---|
+| Avatars, member lists, presence dots, avatar stacks | [avatars.md](references/avatars.md) |
+| Shadows, elevation, cards, menus, dialogs | [shadows.md](references/shadows.md) |
+| Landing pages, articles, headings, search results | [content-layout.md](references/content-layout.md) |
+| Forms, labels, captions, label and value rows | [form-spacing.md](references/form-spacing.md) |
+| Layout edges, grids, table column alignment | [alignment.md](references/alignment.md) |
+| Toasts, snackbars, Undo, temporary messages | [toasts.md](references/toasts.md) |
+| Dark themes, surface colors | [dark-mode-depth.md](references/dark-mode-depth.md) (incomplete) |
+| Dashboards, density, focus, line length | [empty-space.md](references/empty-space.md) |
+| Borders, dividers, settings lists, table lines, inputs | [borders.md](references/borders.md) |
+
+For a full page or a general UI review, start with alignment, empty-space, form-spacing and borders, then add the topics for the components on the page.
+
+## Quick values
+
+- Spacing: 8px grid. Label 8px from its field, 24px from the field above.
+- Groups: space around is at least 2x the space inside.
+- Left edges: 1 main, 3 at most. Never 1 to 4px apart.
+- Shadows: straight down, blur is twice the drop. Card `0 4px 8px`, menu `0 12px 24px`, dialog `0 24px 48px`.
+- Text lines: 45 to 75 characters.
+- Tables: text left, numbers right, no vertical lines.
+- Dividers: 6 to 8% opacity. Input borders: at least 3:1 contrast.
+- Avatars: 24, 32, 40 or 64px.
+- Toasts: 4s plus 1s per 10 words, 3 at most.
+
+## Reporting a review
+
+List each issue with its location, the rule it breaks, the current value and the suggested value. Put issues that block or confuse users first. Don't change code during a review unless asked.

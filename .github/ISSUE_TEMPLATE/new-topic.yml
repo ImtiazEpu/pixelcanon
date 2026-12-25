@@ -1,0 +1,30 @@
+name: Suggest a topic or rule
+description: Propose a new topic, or a rule for an existing one
+title: "Topic: "
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+      placeholder: Empty states
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Optional link to research, a standard or a design system.
+      placeholder: https://
+  - type: textarea
+    id: rules
+    attributes:
+      label: Rules
+      description: The main rules, in your own words and with exact values.
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Contribution
+      options:
+        - label: I'd like to open the pull request for this

@@ -1,0 +1,22 @@
+name: Report a mistake
+description: A wrong value, outdated research, or broken link
+title: "Fix: "
+body:
+  - type: input
+    id: file
+    attributes:
+      label: File
+      placeholder: references/toasts.md
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What should it say?
+      description: Link to evidence if you have it.
