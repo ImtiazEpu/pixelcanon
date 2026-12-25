@@ -4,6 +4,10 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+### Added
+
+- Visual balance topic: visual weight, accents as counterweights and the fold test
+
 ## 1.3.0 - 2026-12-25
 
 ### Added

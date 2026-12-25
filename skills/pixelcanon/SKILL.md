@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for avatars, shadows, page and content layout, form spacing, alignment, toasts, dark mode, empty space, borders, table density, share dialogs, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for avatars, shadows, page and content layout, form spacing, alignment, visual balance, toasts, dark mode, empty space, borders, table density, share dialogs, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -27,6 +27,7 @@ In each file, "Rules" holds the core rules, and "Implementation notes" covers ac
 | Landing pages, articles, headings, search results | [content-layout.md](references/content-layout.md) |
 | Forms, labels, captions, label and value rows | [form-spacing.md](references/form-spacing.md) |
 | Layout edges, grids, table column alignment | [alignment.md](references/alignment.md) |
+| Page composition, visual weight, lopsided layouts | [visual-balance.md](references/visual-balance.md) |
 | Toasts, snackbars, Undo, temporary messages | [toasts.md](references/toasts.md) |
 | Dark themes, surface colors | [dark-mode-depth.md](references/dark-mode-depth.md) (incomplete) |
 | Dashboards, density, focus, line length | [empty-space.md](references/empty-space.md) |
@@ -42,6 +43,7 @@ For a full page or a general UI review, start with clear-differences, alignment,
 - Spacing: 8px grid. Label 8px from its field, 24px from the field above.
 - Groups: space around is at least 2x the space inside.
 - Left edges: 1 main, 3 at most. Never 1 to 4px apart.
+- Balance: no half of the screen holds more than about 60% of the visual mass.
 - Shadows: straight down, blur is twice the drop. Card `0 4px 8px`, menu `0 12px 24px`, dialog `0 24px 48px`.
 - Text lines: 45 to 75 characters.
 - Tables: text left, numbers right, no vertical lines. Row height, padding and font: 52/16/15px, 40/12/14px or 32/8/13px.

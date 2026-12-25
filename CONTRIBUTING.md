@@ -97,7 +97,7 @@ A maintainer checks the reasoning, the values, accessibility and overlap with ot
 
 ## Releases (maintainers)
 
-Plugin users only receive an update when the version changes. For each release:
+New topics collect under "Unreleased" in the changelog, and go out together in one release for about every five topics. Fixes can be released sooner. Plugin users only receive an update when the version changes. For each release:
 
 1. Raise `version` in `.claude-plugin/plugin.json`.
 2. Move the "Unreleased" lines in `CHANGELOG.md` under the same version and date.
