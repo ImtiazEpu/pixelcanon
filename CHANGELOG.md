@@ -4,6 +4,11 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+### Changed
+
+- Shadows topic: two layers, tinted color at about 8%, and blur of 2 to 3 times the drop. The suggested opacity was 12 to 16%.
+- Dark mode depth topic: light top edge and example surface colors
+
 ## 1.5.0 - 2026-12-25
 
 ### Added

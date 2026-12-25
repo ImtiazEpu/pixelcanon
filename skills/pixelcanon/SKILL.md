@@ -56,7 +56,7 @@ For a full page or a general UI review, start with type-scale, spacing-scale, co
 - Left edges: 1 main, 3 at most. Never 1 to 4px apart.
 - Color: about 60% neutral, 30% surfaces and 10% accent, with three accent elements at most.
 - Balance: no half of the screen holds more than about 60% of the visual mass.
-- Shadows: straight down, blur is twice the drop. Card `0 4px 8px`, menu `0 12px 24px`, dialog `0 24px 48px`.
+- Shadows: straight down, two layers at about 8% in a tinted near-black. Contact `0 1px 2px`, plus lift: card `0 4px 8px`, menu `0 12px 24px`, dialog `0 24px 48px`. In dark mode, use lighter surfaces and a 1px light top edge.
 - Type scale: 16, 20, 25, 31 and 39px, 5 sizes at most, weights 400 and 600.
 - Text lines: 45 to 75 characters, line height 1.5 to 1.6, aligned left, 16px side margins on mobile.
 - Tables: text left, numbers right, no vertical lines. Row height, padding and font: 52/16/15px, 40/12/14px or 32/8/13px.

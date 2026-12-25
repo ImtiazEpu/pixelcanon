@@ -27,7 +27,7 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 |---|---|
 | [User avatars](skills/pixelcanon/references/avatars.md) | Fallback initials, shapes, stacks, status dots, sizes |
 | [Icons](skills/pixelcanon/references/icons.md) | One set, stroke and text weight, comparing five free libraries |
-| [Shadows and elevation](skills/pixelcanon/references/shadows.md) | Light direction, shadow levels, opacity |
+| [Shadows and elevation](skills/pixelcanon/references/shadows.md) | Light direction, two layers, tint, shadow levels |
 | [Content layout](skills/pixelcanon/references/content-layout.md) | F-pattern scanning, headings, key message placement |
 | [Type scale](skills/pixelcanon/references/type-scale.md) | One ratio, five sizes, line height, two weights |
 | [Readable text](skills/pixelcanon/references/readable-text.md) | Line length, line height, alignment, mobile margins |
@@ -39,7 +39,7 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Color balance](skills/pixelcanon/references/color-balance.md) | 60/30/10, accent count, tinted grays, blur test |
 | [Toast notifications](skills/pixelcanon/references/toasts.md) | Duration, position, stacking, Undo, accessibility |
 | [Instant feedback](skills/pixelcanon/references/instant-feedback.md) | Updating before the server replies, pending items, retries, rollback |
-| [Dark mode depth](skills/pixelcanon/references/dark-mode-depth.md) | Surface levels (incomplete, help welcome) |
+| [Dark mode depth](skills/pixelcanon/references/dark-mode-depth.md) | Surface levels, light edges (incomplete, help welcome) |
 | [Empty space and focus](skills/pixelcanon/references/empty-space.md) | Density, emphasis, line length |
 | [Borders and dividers](skills/pixelcanon/references/borders.md) | When to use lines, opacity, insets, inputs |
 | [Status badges](skills/pixelcanon/references/status-badges.md) | Four meanings, tints, icons, labels, size |
