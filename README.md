@@ -45,6 +45,11 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Gradients](skills/pixelcanon/references/gradients.md) | Vivid blends, middle stops, grain, text on gradients |
 | [Loading skeletons](skills/pixelcanon/references/skeletons.md) | Matching shapes, shimmer, zero layout shift, skeleton or spinner |
 | [Money screens](skills/pixelcanon/references/money-screens.md) | Balances, signed transactions, review step, transfer status |
+| [Free UI fonts](skills/pixelcanon/references/ui-fonts.md) | Five free fonts compared, tabular numbers, licenses |
+| [Billing pages](skills/pixelcanon/references/billing-pages.md) | Next charge first, expiring cards, invoices, plan changes, canceling |
+| [Blank pages and editors](skills/pixelcanon/references/blank-pages.md) | Cursor in the title, hints, hidden actions, starting points |
+| [Search and filters](skills/pixelcanon/references/search-flows.md) | Full-screen search, steps, live counts, map and list switch |
+| [First run and onboarding](skills/pixelcanon/references/first-run.md) | One question, started checklist, single tips, skip and resume |
 | [Toast notifications](skills/pixelcanon/references/toasts.md) | Duration, position, stacking, Undo, accessibility |
 | [Instant feedback](skills/pixelcanon/references/instant-feedback.md) | Updating before the server replies, pending items, retries, rollback |
 | [Dark mode depth](skills/pixelcanon/references/dark-mode-depth.md) | Surface levels, light edges (incomplete, help welcome) |

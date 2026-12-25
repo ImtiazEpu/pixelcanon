@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for design tokens, corner radius, avatars, icons, buttons, toolbars, shadows, page and content layout, font choice, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, loading skeletons, dark mode, screen states, responsive layouts, empty space, borders, status badges, overview cards, table density, share dialogs, team member pages, money and payment screens, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for design tokens, corner radius, avatars, icons, buttons, toolbars, shadows, page and content layout, font choice, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, loading skeletons, dark mode, screen states, responsive layouts, empty space, borders, status badges, overview cards, table density, share dialogs, team member pages, money and payment screens, free UI fonts, billing pages, blank pages and editors, search and filters, onboarding, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -67,6 +67,11 @@ For other UI work, such as a small fix, use the steps above.
 | Share dialogs, invites, roles, public links | [share-dialogs.md](references/share-dialogs.md) |
 | Team settings, member lists, seats, invites, roles | [team-members.md](references/team-members.md) |
 | Balances, transactions, transfers, checkout, payment cards | [money-screens.md](references/money-screens.md) |
+| Comparing free UI fonts, tabular numbers, font licenses | [ui-fonts.md](references/ui-fonts.md) |
+| Billing settings, invoices, plan changes, cancellation | [billing-pages.md](references/billing-pages.md) |
+| New documents, editors, placeholders, slash commands | [blank-pages.md](references/blank-pages.md) |
+| Search, filters, booking flows, map and list views | [search-flows.md](references/search-flows.md) |
+| Onboarding, product tours, setup checklists, tips | [first-run.md](references/first-run.md) |
 | Near-duplicate sizes, gaps and grays | [clear-differences.md](references/clear-differences.md) |
 
 For a full page or a general UI review, start with color-contrast, type-scale, spacing-scale, color-balance, clear-differences, alignment, empty-space, form-spacing, borders, screen-states and responsive-layouts, then add the topics for the components on the page.
@@ -100,4 +105,9 @@ For a full page or a general UI review, start with color-contrast, type-scale, s
 - Instant feedback: update safe actions before the server replies. Never do this for payments or permanent deletion.
 - Skeletons: match the shape and size of the real content, with 0px layout shift. The shimmer moves in the reading direction.
 - States: design loading, empty, error and success. Layouts work at 320px wide.
+- Number columns: `font-variant-numeric: tabular-nums`. Read a font's license before sharing its files.
+- Billing: next charge first, today's cost before confirming, and a plain cancel link.
+- New pages: cursor in the title, one hint line, and starting points that disappear at the first key.
+- Search on phones: its own screen, one step at a time, and a live count on the filter button.
+- First run: one question at most, a 3 to 5 step checklist, one tip at a time, and Skip in a fixed place.
 - Toasts: 4s plus 1s per 10 words, 3 at most.

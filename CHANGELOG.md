@@ -4,6 +4,16 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+## 1.9.0 - 2026-12-25
+
+### Added
+
+- Free UI fonts topic: five free fonts compared, tabular numbers and licenses
+- Billing pages topic: next charge first, expiring cards, invoices, prorated plan changes and canceling
+- Blank pages and editors topic: cursor in the title, hints, hidden actions and starting points
+- Search and filters topic: full-screen search, one step at a time, live counts and recent searches
+- First run and onboarding topic: one question, a started checklist, single tips, and skip with saved progress
+
 ## 1.8.0 - 2026-12-25
 
 ### Added

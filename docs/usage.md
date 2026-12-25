@@ -88,6 +88,11 @@ Or type `/pixelcanon` with a question. Claude reads only the topics your task ne
 | Skeletons | `/pixelcanon replace the feed spinner with a matching skeleton` |
 | Overview cards | `/pixelcanon calm down the projects grid` |
 | Money screens | `/pixelcanon add a review step to the send money flow` |
+| UI fonts | `/pixelcanon compare Inter, Geist and Manrope for this dashboard` |
+| Billing pages | `/pixelcanon review the billing page, including canceling` |
+| Blank pages | `/pixelcanon improve the new document screen` |
+| Search and filters | `/pixelcanon add a live result count to the filter button` |
+| First run | `/pixelcanon replace the product tour with a setup checklist` |
 | Balance | `/pixelcanon check whether the dashboard looks lopsided or top-heavy` |
 | Tables | `/pixelcanon check column alignment and lines in our tables` |
 | Status | `/pixelcanon make our status badges readable at a glance` |
