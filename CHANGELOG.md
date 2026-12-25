@@ -4,11 +4,14 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+## 1.7.0 - 2026-12-25
+
 ### Added
 
 - Color contrast topic: ratios for text, icons, placeholders and text on images
 - Toolbars and choices topic: daily tools, labels, More menus and shortcuts
 - Gradients topic: OKLCH blending, middle stops, grain and readable text
+- Design tokens topic: color roles, nested radius and a starter set for light and dark themes
 
 ## 1.6.0 - 2026-12-25
 

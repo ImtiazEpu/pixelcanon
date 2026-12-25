@@ -25,6 +25,7 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 
 | Topic | Covers |
 |---|---|
+| [Design tokens](skills/pixelcanon/references/design-tokens.md) | Color roles, starter set, nested radius, light and dark themes |
 | [User avatars](skills/pixelcanon/references/avatars.md) | Fallback initials, shapes, stacks, status dots, sizes |
 | [Icons](skills/pixelcanon/references/icons.md) | One set, stroke and text weight, comparing five free libraries |
 | [Toolbars and choices](skills/pixelcanon/references/toolbars.md) | How many tools, labels, More menus, shortcuts |
