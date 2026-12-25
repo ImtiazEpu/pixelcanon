@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for design tokens, avatars, icons, buttons, toolbars, shadows, page layout, fonts, typography, spacing, forms, text inputs, alignment, visual balance, color, contrast, gradients, toasts, instant feedback, skeletons, dark mode, screen states, responsive layouts, empty space, borders, status badges, overview cards, table density, share dialogs, team pages, payments, billing pages, blank pages and editors, search and filters, onboarding, permission prompts, charts, tree views, AI prompt inputs, checkout, voice messages, command palettes, selection controls, sheets and dialogs, view transitions, success states, kanban boards, cards, pricing, calendars, chat, landing pages, dense tools, dashboards, data tables, mobile tables, corner radius, notification badges, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for design tokens, avatars, icons, buttons, toolbars, shadows, page layout, fonts, typography, spacing, forms, text inputs, alignment, visual balance, color, contrast, gradients, toasts, instant feedback, skeletons, dark mode, screen states, responsive layouts, empty space, borders, status badges, overview cards, table density, share dialogs, team pages, payments, billing pages, blank pages and editors, search and filters, onboarding, permission prompts, charts, tree views, AI prompt inputs, checkout, voice messages, command palettes, selection controls, sheets and dialogs, view transitions, success states, kanban boards, cards, pricing, calendars, chat, landing pages, dense tools, dashboards, data tables, mobile tables, corner radius, notification badges, number formatting, double submits, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -95,6 +95,8 @@ For other UI work, such as a small fix, use the steps above.
 | Tables in narrow spaces | [tables-on-phones.md](references/tables-on-phones.md) |
 | Border radius, nested corners, rings | [corner-radius.md](references/corner-radius.md) |
 | Unread counts, dots on icons, navigation badges | [notification-badges.md](references/notification-badges.md) |
+| Amounts, metrics, relative times, currency | [number-formatting.md](references/number-formatting.md) |
+| Pay and order buttons, double submits, retries | [submit-once.md](references/submit-once.md) |
 | Near-duplicate sizes, gaps and grays | [clear-differences.md](references/clear-differences.md) |
 
 For a full page or a general UI review, start with color-contrast, type-scale, spacing-scale, color-balance, clear-differences, alignment, empty-space, form-spacing, borders, screen-states and responsive-layouts, then add the topics for the components on the page.
@@ -157,4 +159,6 @@ For a full page or a general UI review, start with color-contrast, type-scale, s
 - Radius: 4, 8, 12, 16px or full. Inner = outer - padding, ring = radius + gap, square on an edge.
 - Dark mode: near-black page, lighter surfaces for higher levels, no pure white text, and a calmer accent.
 - Notification badges: cap at 99+, pin to the corner, one signal per row, and clear when seen.
+- Numbers: right-aligned, equal-width digits, 3.4M with the exact value available, and "2h ago" only within a day.
+- Submit once: block on the first tap, use one idempotency key per purchase, and unblock on the response.
 - Toasts: 4s plus 1s per 10 words, 3 at most.

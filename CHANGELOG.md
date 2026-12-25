@@ -4,13 +4,18 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+## 1.15.0 - 2026-12-25
+
 ### Added
 
 - Notification badges topic: 99+ cap, fixed corner, one signal per row and clearing when seen
+- Number formatting topic: equal-width digits, short and exact values, relative times and currency
+- Submit once topic: blocking double taps, idempotency keys, clear results and no timers
 
 ### Changed
 
 - Dark mode topic is now complete: near-black page, three text levels, calmer accents, see-through lines and images
+- Avatars topic: fallback order, one letter below 24px, and one status signal
 
 ## 1.14.0 - 2026-12-25
 

@@ -42,7 +42,7 @@ A small button with a larger tap area:
 - Prefer leaving the button enabled and explaining the problem when it's pressed. Disable it only when the reason is simple and visible.
 - A button with the `disabled` attribute can't get keyboard focus. If people need to find it and hear the reason, use `aria-disabled="true"` with `aria-describedby`, and block the action in code.
 - While loading, keep the accessible name and announce the state. For long or important actions, show text such as "Processing…".
-- Ignoring clicks in the browser isn't enough for payments or new records. The server needs to reject duplicates too.
+- Ignoring clicks in the browser isn't enough for payments or new records. The server needs to reject duplicates too. See [submit-once.md](submit-once.md).
 - For dangerous actions, name the result: "Delete project". Don't make it the default focus.
 - Style hover, pressed, focus, loading and disabled. Don't rely on hover, since touch screens don't have it.
 - Let long or translated labels wrap or widen the button. Don't cut them off.

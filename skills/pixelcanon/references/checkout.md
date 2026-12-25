@@ -36,7 +36,7 @@ Problem: people leave when they lose sight of the total, meet too many fields or
 - Ask only for what you need. Get the postal code before the city if it can fill it in.
 - Group card digits in fours on screen, but accept pasted numbers with or without spaces.
 - After a declined payment, keep everything except the CVC, say what to try next and confirm that no money was taken, if that's true.
-- Block double payments on the server, not only in the button.
+- Block double payments on the server, not only in the button. See [submit-once.md](submit-once.md).
 - Trust signs work best near the card field, in plain words. Don't add badges you can't back up.
 
 ## Checklist
