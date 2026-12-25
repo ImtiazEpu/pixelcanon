@@ -58,6 +58,11 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Voice messages](skills/pixelcanon/references/voice-messages.md) | Recording feedback, cancel line, lock, silence, playback |
 | [Command palettes](skills/pixelcanon/references/command-palettes.md) | Saved results first, action bar, action list, background blur |
 | [Selection controls](skills/pixelcanon/references/selection-controls.md) | Switch, checkbox, radio, dropdown or segmented control |
+| [Sheets, dialogs and drawers](skills/pixelcanon/references/sheets-dialogs.md) | Which container to use, sheet heights, drawer width, no stacking |
+| [View transitions](skills/pixelcanon/references/view-transitions.md) | Shared names, unique rows, theme spread, page to page |
+| [Success states](skills/pixelcanon/references/success-states.md) | What happened, next step, stakes, open steps, celebration |
+| [Kanban boards](skills/pixelcanon/references/kanban-boards.md) | Lifted card, placeholder, limits, collapsed columns, rows |
+| [Cards](skills/pixelcanon/references/cards.md) | When to use a card, style by background, one action, image ratio |
 | [Toast notifications](skills/pixelcanon/references/toasts.md) | Duration, position, stacking, Undo, accessibility |
 | [Instant feedback](skills/pixelcanon/references/instant-feedback.md) | Updating before the server replies, pending items, retries, rollback |
 | [Dark mode depth](skills/pixelcanon/references/dark-mode-depth.md) | Surface levels, light edges (incomplete, help welcome) |

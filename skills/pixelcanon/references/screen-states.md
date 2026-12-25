@@ -27,6 +27,7 @@ The time limits follow [Nielsen Norman Group's response time guidance](https://w
 
 ## How this fits with other topics
 
+- For what to show after success, see [success-states.md](success-states.md).
 - For how to build skeletons, see [skeletons.md](skeletons.md).
 - Safe actions don't need a loading state. See [instant-feedback.md](instant-feedback.md).
 - For short confirmations, see [toasts.md](toasts.md). For field errors, see [text-inputs.md](text-inputs.md).

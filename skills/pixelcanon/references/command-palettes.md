@@ -22,7 +22,7 @@ Problem: a palette is opened many times a day, so an empty list or a spinner mak
 ## How this fits with other topics
 
 - For shortcuts on toolbars, see [toolbars.md](toolbars.md). For search on phones, see [search-flows.md](search-flows.md).
-- This is for palettes only. A dialog that needs a decision should still dim the page.
+- This is for palettes only. A dialog that needs a decision should still dim the page. See [sheets-dialogs.md](sheets-dialogs.md).
 
 ## Implementation notes
 

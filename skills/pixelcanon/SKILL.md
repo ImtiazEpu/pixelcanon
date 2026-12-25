@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for design tokens, corner radius, avatars, icons, buttons, toolbars, shadows, page and content layout, font choice, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, loading skeletons, dark mode, screen states, responsive layouts, empty space, borders, status badges, overview cards, table density, share dialogs, team member pages, money and payment screens, free UI fonts, billing pages, blank pages and editors, search and filters, onboarding, permission prompts, charts, tree views, AI prompt inputs, checkout, voice messages, command palettes, selection controls, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for design tokens, corner radius, avatars, icons, buttons, toolbars, shadows, page and content layout, font choice, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, loading skeletons, dark mode, screen states, responsive layouts, empty space, borders, status badges, overview cards, table density, share dialogs, team member pages, money and payment screens, free UI fonts, billing pages, blank pages and editors, search and filters, onboarding, permission prompts, charts, tree views, AI prompt inputs, checkout, voice messages, command palettes, selection controls, sheets and dialogs, view transitions, success states, kanban boards, cards, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -80,6 +80,11 @@ For other UI work, such as a small fix, use the steps above.
 | Voice notes, audio recording and playback | [voice-messages.md](references/voice-messages.md) |
 | Cmd+K menus, launchers, quick search | [command-palettes.md](references/command-palettes.md) |
 | Switches, checkboxes, radio buttons, dropdowns, settings | [selection-controls.md](references/selection-controls.md) |
+| Bottom sheets, modals, drawers, confirmations | [sheets-dialogs.md](references/sheets-dialogs.md) |
+| Page transitions, list reordering, theme switch animation | [view-transitions.md](references/view-transitions.md) |
+| Confirmation pages, receipts, saved messages | [success-states.md](references/success-states.md) |
+| Task boards, pipelines, drag and drop | [kanban-boards.md](references/kanban-boards.md) |
+| Card grids, panels, nested boxes | [cards.md](references/cards.md) |
 | Near-duplicate sizes, gaps and grays | [clear-differences.md](references/clear-differences.md) |
 
 For a full page or a general UI review, start with color-contrast, type-scale, spacing-scale, color-balance, clear-differences, alignment, empty-space, form-spacing, borders, screen-states and responsive-layouts, then add the topics for the components on the page.
@@ -126,4 +131,9 @@ For a full page or a general UI review, start with color-contrast, type-scale, s
 - Voice messages: feedback outside the thumb, a cancel line, a lock, and a way to record without holding.
 - Command palettes: saved results at once, a thin loading line, and a bar that says what Enter does.
 - Controls: a switch acts now, a checkbox waits for Save, radios up to 5, segments for 2 to 4.
+- Containers: a sheet or drawer keeps the page, a dialog stops it. Sheets at 15, 50 or 92%, and one at a time.
+- View transitions: the same name on both sides, unique names, and a plain change where unsupported.
+- Success: name what happened, offer one next step, and keep payment receipts on a page.
+- Boards: a lifted card, a placeholder as tall as the card, limits in the header, and a way to move without dragging.
+- Cards: one item each, never nested. Border on white, shadow on gray, flat in panels.
 - Toasts: 4s plus 1s per 10 words, 3 at most.

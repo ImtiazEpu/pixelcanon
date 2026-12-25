@@ -4,6 +4,16 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+## 1.12.0 - 2026-12-25
+
+### Added
+
+- Sheets, dialogs and drawers topic: which container to use, sheet heights, drawer limits and no stacking
+- View transitions topic: shared names, unique rows, browser support and reduced motion
+- Success states topic: what happened, the next step, matching the stakes and rare celebrations
+- Kanban boards topic: lifted card, full-height placeholder, column limits, collapsed columns and rows
+- Cards topic: when to use a card, style by background, one action, no nesting and one image ratio
+
 ## 1.11.0 - 2026-12-25
 
 ### Added

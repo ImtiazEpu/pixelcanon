@@ -101,6 +101,11 @@ Or type `/pixelcanon` with a question. Claude reads only the topics your task ne
 | Voice messages | `/pixelcanon add a voice note button with cancel and lock` |
 | Command palettes | `/pixelcanon make the Cmd+K menu feel instant` |
 | Selection controls | `/pixelcanon check that every settings control matches what it does` |
+| Sheets and dialogs | `/pixelcanon decide between a dialog, sheet and drawer for editing` |
+| View transitions | `/pixelcanon animate the card into the detail page without a library` |
+| Success states | `/pixelcanon rewrite the confirmation screen after sending an invoice` |
+| Kanban boards | `/pixelcanon improve drag and drop on the task board` |
+| Cards | `/pixelcanon find nested cards and settings that shouldn't be cards` |
 | Balance | `/pixelcanon check whether the dashboard looks lopsided or top-heavy` |
 | Tables | `/pixelcanon check column alignment and lines in our tables` |
 | Status | `/pixelcanon make our status badges readable at a glance` |
