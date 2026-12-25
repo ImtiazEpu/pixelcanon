@@ -7,6 +7,8 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 ### Added
 
 - Money screens topic: balances, signed transactions, a review step, transfer status and card freeze
+- Buttons topic: tap area, labels, one primary, loading, focus and disabled states
+- Loading skeletons topic: matching shapes, shimmer direction and zero layout shift
 
 ## 1.7.0 - 2026-12-25
 

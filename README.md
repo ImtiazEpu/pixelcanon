@@ -28,6 +28,7 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Design tokens](skills/pixelcanon/references/design-tokens.md) | Color roles, starter set, nested radius, light and dark themes |
 | [User avatars](skills/pixelcanon/references/avatars.md) | Fallback initials, shapes, stacks, status dots, sizes |
 | [Icons](skills/pixelcanon/references/icons.md) | One set, stroke and text weight, comparing five free libraries |
+| [Buttons](skills/pixelcanon/references/buttons.md) | Tap area, labels, one primary, loading, focus and disabled states |
 | [Toolbars and choices](skills/pixelcanon/references/toolbars.md) | How many tools, labels, More menus, shortcuts |
 | [Shadows and elevation](skills/pixelcanon/references/shadows.md) | Light direction, two layers, tint, shadow levels |
 | [Content layout](skills/pixelcanon/references/content-layout.md) | F-pattern scanning, headings, key message placement |
@@ -41,6 +42,7 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Color balance](skills/pixelcanon/references/color-balance.md) | 60/30/10, accent count, tinted grays, blur test |
 | [Color contrast](skills/pixelcanon/references/color-contrast.md) | Ratios for text, icons, placeholders and text on images |
 | [Gradients](skills/pixelcanon/references/gradients.md) | Vivid blends, middle stops, grain, text on gradients |
+| [Loading skeletons](skills/pixelcanon/references/skeletons.md) | Matching shapes, shimmer, zero layout shift, skeleton or spinner |
 | [Money screens](skills/pixelcanon/references/money-screens.md) | Balances, signed transactions, review step, transfer status |
 | [Toast notifications](skills/pixelcanon/references/toasts.md) | Duration, position, stacking, Undo, accessibility |
 | [Instant feedback](skills/pixelcanon/references/instant-feedback.md) | Updating before the server replies, pending items, retries, rollback |

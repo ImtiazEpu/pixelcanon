@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for design tokens, corner radius, avatars, icons, toolbars, shadows, page and content layout, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, dark mode, screen states, responsive layouts, empty space, borders, status badges, table density, share dialogs, team member pages, money and payment screens, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for design tokens, corner radius, avatars, icons, buttons, toolbars, shadows, page and content layout, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, loading skeletons, dark mode, screen states, responsive layouts, empty space, borders, status badges, table density, share dialogs, team member pages, money and payment screens, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -38,6 +38,7 @@ For other UI work, such as a small fix, use the steps above.
 | New design systems, theme files, hardcoded values, corner radius | [design-tokens.md](references/design-tokens.md) |
 | Avatars, member lists, presence dots, avatar stacks | [avatars.md](references/avatars.md) |
 | Icons, icon libraries, icon buttons, navigation icons | [icons.md](references/icons.md) |
+| Buttons, labels, loading, focus and disabled states | [buttons.md](references/buttons.md) |
 | Toolbars, menus, editors, too many options | [toolbars.md](references/toolbars.md) |
 | Shadows, elevation, cards, menus, dialogs | [shadows.md](references/shadows.md) |
 | Landing pages, articles, headings, search results | [content-layout.md](references/content-layout.md) |
@@ -54,6 +55,7 @@ For other UI work, such as a small fix, use the steps above.
 | Toasts, snackbars, Undo, temporary messages | [toasts.md](references/toasts.md) |
 | Likes, toggles, pending states, slow requests, offline changes | [instant-feedback.md](references/instant-feedback.md) |
 | Dark themes, surface colors | [dark-mode-depth.md](references/dark-mode-depth.md) (incomplete) |
+| Skeletons, shimmer, spinners, layout shift | [skeletons.md](references/skeletons.md) |
 | Loading, empty, error, offline and no-access states | [screen-states.md](references/screen-states.md) |
 | Phones, breakpoints, touch targets, tables on small screens | [responsive-layouts.md](references/responsive-layouts.md) |
 | Dashboards, density, focus, line length | [empty-space.md](references/empty-space.md) |
@@ -84,6 +86,7 @@ For a full page or a general UI review, start with color-contrast, type-scale, s
 - Text lines: 45 to 75 characters, line height 1.5 to 1.6, aligned left, 16px side margins on mobile.
 - Tables: text left, numbers right, no vertical lines. Row height, padding and font: 52/16/15px, 40/12/14px or 32/8/13px.
 - Dividers: 6 to 8% opacity. Input borders: at least 3:1 contrast.
+- Buttons: 44px tap area, a verb and an object, one filled button, same width while loading, and a reason when disabled.
 - Toolbars: 3 to 5 labeled tools, with the rest under "More".
 - Icons: one set per product and one stroke width, matched to the label weight.
 - Avatars: 24, 32, 40 or 64px.
@@ -91,5 +94,6 @@ For a full page or a general UI review, start with color-contrast, type-scale, s
 - Status badges: 4 colors at most, a 12% tint, an icon, 22px high with 12px text.
 - Money: the balance is the largest text, every amount has a sign, and a review step comes before sending.
 - Instant feedback: update safe actions before the server replies. Never do this for payments or permanent deletion.
+- Skeletons: match the shape and size of the real content, with 0px layout shift. The shimmer moves in the reading direction.
 - States: design loading, empty, error and success. Layouts work at 320px wide.
 - Toasts: 4s plus 1s per 10 words, 3 at most.

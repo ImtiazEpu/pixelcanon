@@ -74,6 +74,7 @@ Or type `/pixelcanon` with a question. Claude reads only the topics your task ne
 | Spacing in forms | `/pixelcanon check our forms for label and button spacing` |
 | Inputs | `/pixelcanon review our inputs for labels, focus, errors and mobile keyboards` |
 | Shadows | `/pixelcanon find every box-shadow and map it to card, menu or dialog` |
+| Buttons | `/pixelcanon check every state of the Button component` |
 | Toolbars | `/pixelcanon simplify the editor toolbar and suggest what goes under More` |
 | Design tokens | `/pixelcanon replace the hardcoded colors and gaps with tokens` |
 | Icons | `/pixelcanon check for mixed icon sets and stroke widths` |
@@ -83,6 +84,7 @@ Or type `/pixelcanon` with a question. Claude reads only the topics your task ne
 | Mobile | `/pixelcanon check the dashboard at 320px wide` |
 | Contrast | `/pixelcanon calculate the contrast of every gray text color` |
 | Gradients | `/pixelcanon fix the gray middle in the hero gradient` |
+| Skeletons | `/pixelcanon replace the feed spinner with a matching skeleton` |
 | Money screens | `/pixelcanon add a review step to the send money flow` |
 | Balance | `/pixelcanon check whether the dashboard looks lopsided or top-heavy` |
 | Tables | `/pixelcanon check column alignment and lines in our tables` |
