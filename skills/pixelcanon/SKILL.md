@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for design tokens, corner radius, avatars, icons, buttons, toolbars, shadows, page and content layout, font choice, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, loading skeletons, dark mode, screen states, responsive layouts, empty space, borders, status badges, overview cards, table density, share dialogs, team member pages, money and payment screens, free UI fonts, billing pages, blank pages and editors, search and filters, onboarding, permission prompts, charts, tree views, AI prompt inputs, checkout, voice messages, command palettes, selection controls, sheets and dialogs, view transitions, success states, kanban boards, cards, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for design tokens, corner radius, avatars, icons, buttons, toolbars, shadows, page layout, fonts, typography, spacing, forms, text inputs, alignment, visual balance, color, contrast, gradients, toasts, instant feedback, loading skeletons, dark mode, screen states, responsive layouts, empty space, borders, status badges, overview cards, table density, share dialogs, team pages, payments, billing pages, blank pages and editors, search and filters, onboarding, permission prompts, charts, tree views, AI prompt inputs, checkout, voice messages, command palettes, selection controls, sheets and dialogs, view transitions, success states, kanban boards, cards, pricing, calendars, chat, landing pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -85,6 +85,10 @@ For other UI work, such as a small fix, use the steps above.
 | Confirmation pages, receipts, saved messages | [success-states.md](references/success-states.md) |
 | Task boards, pipelines, drag and drop | [kanban-boards.md](references/kanban-boards.md) |
 | Card grids, panels, nested boxes | [cards.md](references/cards.md) |
+| Plans, tiers, monthly and annual prices | [pricing-pages.md](references/pricing-pages.md) |
+| Week and day views, scheduling, booking | [calendars.md](references/calendars.md) |
+| Team chat, messaging, comments | [chat-threads.md](references/chat-threads.md) |
+| Home pages, hero sections, pages that look generated | [landing-pages.md](references/landing-pages.md) |
 | Near-duplicate sizes, gaps and grays | [clear-differences.md](references/clear-differences.md) |
 
 For a full page or a general UI review, start with color-contrast, type-scale, spacing-scale, color-balance, clear-differences, alignment, empty-space, form-spacing, borders, screen-states and responsive-layouts, then add the topics for the components on the page.
@@ -136,4 +140,8 @@ For a full page or a general UI review, start with color-contrast, type-scale, s
 - Success: name what happened, offer one next step, and keep payment receipts on a page.
 - Boards: a lifted card, a placeholder as tall as the card, limits in the header, and a way to move without dragging.
 - Cards: one item each, never nested. Border on white, shadow on gray, flat in panels.
+- Pricing: one highlighted plan, only the differences, one filled button, and savings in money.
+- Calendars: open at now, a 3px stripe with a 10% tint, 60px an hour, and overlapping events side by side.
+- Chat: group within 2 minutes, 4px inside and 16px between groups, and never move the list while people read.
+- Landing pages: an outcome headline, the real product, one main button, and proof that's never invented.
 - Toasts: 4s plus 1s per 10 words, 3 at most.

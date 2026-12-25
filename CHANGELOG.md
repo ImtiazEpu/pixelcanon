@@ -4,6 +4,19 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+## 1.13.0 - 2026-12-25
+
+### Added
+
+- Pricing pages topic: one highlighted plan, one badge, differences only and savings in money
+- Calendars topic: open at now, stripes, overlaps, duration, 15-minute steps and an all-day row
+- Chat threads topic: grouping, day dividers, instant sending, steady scrolling and typing
+- Landing pages topic: outcome headline, one accent, one main action and real proof
+
+### Changed
+
+- Type scale topic: three text colors inside a line, letter spacing for large titles and small capitals, and contrast for muted text
+
 ## 1.12.0 - 2026-12-25
 
 ### Added

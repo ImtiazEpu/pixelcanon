@@ -106,6 +106,10 @@ Or type `/pixelcanon` with a question. Claude reads only the topics your task ne
 | Success states | `/pixelcanon rewrite the confirmation screen after sending an invoice` |
 | Kanban boards | `/pixelcanon improve drag and drop on the task board` |
 | Cards | `/pixelcanon find nested cards and settings that shouldn't be cards` |
+| Pricing pages | `/pixelcanon make the plans easier to compare` |
+| Calendars | `/pixelcanon fix overlapping events in the week view` |
+| Chat threads | `/pixelcanon group messages and stop the list from jumping` |
+| Landing pages | `/pixelcanon make this landing page look less generic` |
 | Balance | `/pixelcanon check whether the dashboard looks lopsided or top-heavy` |
 | Tables | `/pixelcanon check column alignment and lines in our tables` |
 | Status | `/pixelcanon make our status badges readable at a glance` |

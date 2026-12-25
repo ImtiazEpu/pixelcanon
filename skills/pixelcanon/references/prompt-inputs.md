@@ -28,7 +28,7 @@ Problem: a prompt box looks simple, but it feels cheap when its states are missi
 ## Implementation notes
 
 - Use a real `<textarea>` with a label. `field-sizing: content` can grow it, with a script as a fallback for browsers without it.
-- Stop growing at about 40% of the screen height, and then scroll inside the box.
+- Stop growing at about 40% of the screen height for long prompts, or at 5 lines in a chat, and then scroll inside the box.
 - Enter sends and Shift+Enter adds a line on desktop. On phones, Enter adds a line. Don't send while an input method is composing, as in Bangla, Japanese or Chinese: check `event.isComposing`.
 - Keep the text if sending fails, and save a draft if people leave.
 - Stop keeps the part that was already written, and says it was stopped.

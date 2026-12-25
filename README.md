@@ -63,6 +63,10 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Success states](skills/pixelcanon/references/success-states.md) | What happened, next step, stakes, open steps, celebration |
 | [Kanban boards](skills/pixelcanon/references/kanban-boards.md) | Lifted card, placeholder, limits, collapsed columns, rows |
 | [Cards](skills/pixelcanon/references/cards.md) | When to use a card, style by background, one action, image ratio |
+| [Pricing pages](skills/pixelcanon/references/pricing-pages.md) | One highlighted plan, differences only, savings in money |
+| [Calendars](skills/pixelcanon/references/calendars.md) | Opens at now, stripes, overlaps, duration, all-day row |
+| [Chat threads](skills/pixelcanon/references/chat-threads.md) | Grouping, dates, sending, scrolling, typing |
+| [Landing pages](skills/pixelcanon/references/landing-pages.md) | Outcome headline, real product, one action, real proof |
 | [Toast notifications](skills/pixelcanon/references/toasts.md) | Duration, position, stacking, Undo, accessibility |
 | [Instant feedback](skills/pixelcanon/references/instant-feedback.md) | Updating before the server replies, pending items, retries, rollback |
 | [Dark mode depth](skills/pixelcanon/references/dark-mode-depth.md) | Surface levels, light edges (incomplete, help welcome) |
