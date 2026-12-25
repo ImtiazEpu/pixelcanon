@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for design tokens, avatars, icons, buttons, toolbars, shadows, layout, typography, spacing, forms, alignment, balance, color, contrast, gradients, toasts, feedback, skeletons, dark mode, screen states, responsive layouts, empty space, borders, badges, cards, tables, share dialogs, team pages, payments, billing, editors, search and filters, onboarding, permission prompts, charts, tree views, AI prompt inputs, checkout, voice messages, command palettes, selection controls, sheets and dialogs, view transitions, success states, kanban boards, pricing, calendars, chat, landing pages, dense tools, dashboards, corner radius, number formatting, double submits, copy buttons, scroll position, resizable panels, pull to refresh, bulk actions, disabled buttons, hover and touch, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for design tokens, avatars, icons, buttons, toolbars, shadows, layout, typography, spacing, forms, alignment, balance, color, contrast, gradients, toasts, feedback, skeletons, dark mode, screen states, responsive layouts, empty space, borders, badges, cards, tables, share dialogs, team pages, payments, billing, editors, search and filters, onboarding, permission prompts, charts, tree views, AI prompt inputs, checkout, voice messages, command palettes, selection controls, sheets and dialogs, view transitions, success states, kanban boards, pricing, calendars, chat, landing pages, dense tools, dashboards, corner radius, number formatting, double submits, copy buttons, scroll position, resizable panels, pull to refresh, bulk actions, disabled buttons, hover and touch, long content, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -104,6 +104,7 @@ For other UI work, such as a small fix, use the steps above.
 | Multi-select, select all, bulk delete | [bulk-actions.md](references/bulk-actions.md) |
 | Disabled submit buttons, missing fields, busy buttons | [disabled-buttons.md](references/disabled-buttons.md) |
 | Hover actions on touch screens, sticky hover | [hover-and-touch.md](references/hover-and-touch.md) |
+| Long names, file names, emails, links, real data | [long-content.md](references/long-content.md) |
 | Near-duplicate sizes, gaps and grays | [clear-differences.md](references/clear-differences.md) |
 
 For a full page or a general UI review, start with color-contrast, type-scale, spacing-scale, color-balance, clear-differences, alignment, empty-space, form-spacing, borders, screen-states and responsive-layouts, then add the topics for the components on the page.
@@ -175,4 +176,5 @@ For a full page or a general UI review, start with color-contrast, type-scale, s
 - Bulk actions: say how many, keep the selection across pages, and offer Undo for 10 seconds.
 - Disabled buttons: keep them enabled, explain on press, and move focus to the first problem.
 - Hover: only inside `@media (hover: hover)`, never for the main action, and always with focus too.
+- Long content: `min-width: 0` on the text, cut file names in the middle, and `overflow-wrap: anywhere` for links.
 - Toasts: 4s plus 1s per 10 words, 3 at most.
