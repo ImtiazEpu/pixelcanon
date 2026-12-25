@@ -4,11 +4,15 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+## 1.17.0 - 2026-12-25
+
 ### Added
 
 - Disabled buttons topic: enabled buttons that explain, focus on the first problem and a busy state that keeps focus
 - Hover and touch topic: hover queries, a visible main action, a home for extras and larger targets
 - Long content topic: text that shrinks, cutting the middle, equal-width digits and breaking long links
+- Instant updates topic: what to show at once, what waits for the server and going back on failure
+- Settings pages topic: two ways to save, groups by task, search, resets and dangerous actions kept apart
 
 ## 1.16.0 - 2026-12-25
 

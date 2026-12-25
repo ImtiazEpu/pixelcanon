@@ -1,7 +1,7 @@
 {
   "name": "pixelcanon",
   "displayName": "PixelCanon",
-  "version": "1.16.0",
+  "version": "1.17.0",
   "description": "Exact UI design rules for building and reviewing interfaces: spacing, alignment, shadows, borders, toasts, avatars, dark mode and more",
   "icon": "./assets/icon.png",
   "author": {
