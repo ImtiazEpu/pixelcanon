@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for design tokens, corner radius, avatars, icons, buttons, toolbars, shadows, page and content layout, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, loading skeletons, dark mode, screen states, responsive layouts, empty space, borders, status badges, table density, share dialogs, team member pages, money and payment screens, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for design tokens, corner radius, avatars, icons, buttons, toolbars, shadows, page and content layout, font choice, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, loading skeletons, dark mode, screen states, responsive layouts, empty space, borders, status badges, table density, share dialogs, team member pages, money and payment screens, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -42,6 +42,7 @@ For other UI work, such as a small fix, use the steps above.
 | Toolbars, menus, editors, too many options | [toolbars.md](references/toolbars.md) |
 | Shadows, elevation, cards, menus, dialogs | [shadows.md](references/shadows.md) |
 | Landing pages, articles, headings, search results | [content-layout.md](references/content-layout.md) |
+| Choosing a font, web font loading, template look | [font-choice.md](references/font-choice.md) |
 | Font sizes, headings, weights, typography tokens | [type-scale.md](references/type-scale.md) |
 | Body text, line length, line height, docs, emails | [readable-text.md](references/readable-text.md) |
 | Any layout, spacing tokens, inconsistent gaps | [spacing-scale.md](references/spacing-scale.md) |
@@ -82,6 +83,7 @@ For a full page or a general UI review, start with color-contrast, type-scale, s
 - Gradients: blend far-apart hues with `in oklch` or a middle stop. Text passes at the worst point.
 - Balance: no half of the screen holds more than about 60% of the visual mass.
 - Shadows: straight down, two layers at about 8% in a tinted near-black. Contact `0 1px 2px`, plus lift: card `0 4px 8px`, menu `0 12px 24px`, dialog `0 24px 48px`. In dark mode, use lighter surfaces and a 1px light top edge.
+- Font: chosen to fit the product, really loaded, one family and two weights.
 - Type scale: 16, 20, 25, 31 and 39px, 5 sizes at most, weights 400 and 600.
 - Text lines: 45 to 75 characters, line height 1.5 to 1.6, aligned left, 16px side margins on mobile.
 - Tables: text left, numbers right, no vertical lines. Row height, padding and font: 52/16/15px, 40/12/14px or 32/8/13px.
