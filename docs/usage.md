@@ -71,6 +71,7 @@ Fixing one topic at a time keeps each change easy to check.
 | Status | `/pixelcanon make our status badges readable at a glance` |
 | Density | `/pixelcanon add Comfortable, Compact and Dense presets to our tables` |
 | Toasts | `/pixelcanon audit our toasts for timing, stacking and accessibility` |
+| Slow actions | `/pixelcanon find taps that wait for the server and could update at once` |
 | Borders | `/pixelcanon find borders we can replace with space or background` |
 | Sharing | `/pixelcanon review our share dialog for unclear access and roles` |
 | Team settings | `/pixelcanon review our members page for invites, seats and roles` |

@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for avatars, icons, shadows, page and content layout, type scale, readable text, spacing scale, form spacing, alignment, visual balance, toasts, dark mode, empty space, borders, status badges, table density, share dialogs, team member pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for avatars, icons, shadows, page and content layout, type scale, readable text, spacing scale, form spacing, alignment, visual balance, toasts, instant feedback, dark mode, empty space, borders, status badges, table density, share dialogs, team member pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -33,6 +33,7 @@ In each file, "Rules" holds the core rules, and "Implementation notes" covers ac
 | Layout edges, grids, table column alignment | [alignment.md](references/alignment.md) |
 | Page composition, visual weight, lopsided layouts | [visual-balance.md](references/visual-balance.md) |
 | Toasts, snackbars, Undo, temporary messages | [toasts.md](references/toasts.md) |
+| Likes, toggles, pending states, slow requests, offline changes | [instant-feedback.md](references/instant-feedback.md) |
 | Dark themes, surface colors | [dark-mode-depth.md](references/dark-mode-depth.md) (incomplete) |
 | Dashboards, density, focus, line length | [empty-space.md](references/empty-space.md) |
 | Borders, dividers, settings lists, table lines, inputs | [borders.md](references/borders.md) |
@@ -60,6 +61,7 @@ For a full page or a general UI review, start with type-scale, spacing-scale, cl
 - Avatars: 24, 32, 40 or 64px.
 - Close but not equal looks like a mistake: match values, or make them clearly different. Headings are at least 1.5x body, and gaps are equal or doubled.
 - Status badges: 4 colors at most, a 12% tint, an icon, 22px high with 12px text.
+- Instant feedback: update safe actions before the server replies. Never do this for payments or permanent deletion.
 - Toasts: 4s plus 1s per 10 words, 3 at most.
 
 ## Reporting a review
