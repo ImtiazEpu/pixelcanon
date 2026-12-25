@@ -29,6 +29,7 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Icons](skills/pixelcanon/references/icons.md) | One set, stroke and text weight, comparing five free libraries |
 | [Shadows and elevation](skills/pixelcanon/references/shadows.md) | Light direction, shadow levels, opacity |
 | [Content layout](skills/pixelcanon/references/content-layout.md) | F-pattern scanning, headings, key message placement |
+| [Readable text](skills/pixelcanon/references/readable-text.md) | Line length, line height, alignment, mobile margins |
 | [Spacing scale](skills/pixelcanon/references/spacing-scale.md) | One scale, three gaps per screen, grid check |
 | [White space and grouping](skills/pixelcanon/references/form-spacing.md) | Labels, section headings, captions, form buttons |
 | [Alignment](skills/pixelcanon/references/alignment.md) | Left edges, 8px grid, table columns |

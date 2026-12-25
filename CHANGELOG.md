@@ -4,12 +4,15 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+## 1.4.0 - 2026-12-25
+
 ### Added
 
 - Visual balance topic: visual weight, accents as counterweights and the fold test
 - Icons topic: one set, matching strokes and a comparison of five free libraries
 - Spacing scale topic: one scale, three gaps per screen and the 8px grid check
 - Team members topic: pending invites, seats, role descriptions, removal and the last owner
+- Readable text topic: line length, line height, alignment and mobile margins
 
 ## 1.3.0 - 2026-12-25
 

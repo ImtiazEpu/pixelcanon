@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for avatars, icons, shadows, page and content layout, spacing scale, form spacing, alignment, visual balance, toasts, dark mode, empty space, borders, table density, share dialogs, team member pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for avatars, icons, shadows, page and content layout, readable text, spacing scale, form spacing, alignment, visual balance, toasts, dark mode, empty space, borders, table density, share dialogs, team member pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -26,6 +26,7 @@ In each file, "Rules" holds the core rules, and "Implementation notes" covers ac
 | Icons, icon libraries, icon buttons, navigation icons | [icons.md](references/icons.md) |
 | Shadows, elevation, cards, menus, dialogs | [shadows.md](references/shadows.md) |
 | Landing pages, articles, headings, search results | [content-layout.md](references/content-layout.md) |
+| Body text, line length, line height, docs, emails | [readable-text.md](references/readable-text.md) |
 | Any layout, spacing tokens, inconsistent gaps | [spacing-scale.md](references/spacing-scale.md) |
 | Forms, labels, captions, label and value rows | [form-spacing.md](references/form-spacing.md) |
 | Layout edges, grids, table column alignment | [alignment.md](references/alignment.md) |
@@ -49,7 +50,7 @@ For a full page or a general UI review, start with spacing-scale, clear-differen
 - Left edges: 1 main, 3 at most. Never 1 to 4px apart.
 - Balance: no half of the screen holds more than about 60% of the visual mass.
 - Shadows: straight down, blur is twice the drop. Card `0 4px 8px`, menu `0 12px 24px`, dialog `0 24px 48px`.
-- Text lines: 45 to 75 characters.
+- Text lines: 45 to 75 characters, line height 1.5 to 1.6, aligned left, 16px side margins on mobile.
 - Tables: text left, numbers right, no vertical lines. Row height, padding and font: 52/16/15px, 40/12/14px or 32/8/13px.
 - Dividers: 6 to 8% opacity. Input borders: at least 3:1 contrast.
 - Icons: one set per product and one stroke width, matched to the label weight.
