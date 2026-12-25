@@ -68,6 +68,7 @@ Fixing one topic at a time keeps each change easy to check.
 | Alignment | `/pixelcanon count the left edges on the profile page` |
 | Balance | `/pixelcanon check whether the dashboard looks lopsided or top-heavy` |
 | Tables | `/pixelcanon check column alignment and lines in our tables` |
+| Status | `/pixelcanon make our status badges readable at a glance` |
 | Density | `/pixelcanon add Comfortable, Compact and Dense presets to our tables` |
 | Toasts | `/pixelcanon audit our toasts for timing, stacking and accessibility` |
 | Borders | `/pixelcanon find borders we can replace with space or background` |

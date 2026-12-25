@@ -7,6 +7,7 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 ### Added
 
 - Type scale topic: one ratio, five sizes, line height and two weights
+- Status badges topic: four meanings, tints, icons, labels and size
 
 ## 1.4.0 - 2026-12-25
 
