@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for avatars, icons, shadows, page and content layout, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, toasts, instant feedback, dark mode, screen states, responsive layouts, empty space, borders, status badges, table density, share dialogs, team member pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for avatars, icons, toolbars, shadows, page and content layout, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, toasts, instant feedback, dark mode, screen states, responsive layouts, empty space, borders, status badges, table density, share dialogs, team member pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -37,6 +37,7 @@ For other UI work, such as a small fix, use the steps above.
 |---|---|
 | Avatars, member lists, presence dots, avatar stacks | [avatars.md](references/avatars.md) |
 | Icons, icon libraries, icon buttons, navigation icons | [icons.md](references/icons.md) |
+| Toolbars, menus, editors, too many options | [toolbars.md](references/toolbars.md) |
 | Shadows, elevation, cards, menus, dialogs | [shadows.md](references/shadows.md) |
 | Landing pages, articles, headings, search results | [content-layout.md](references/content-layout.md) |
 | Font sizes, headings, weights, typography tokens | [type-scale.md](references/type-scale.md) |
@@ -78,6 +79,7 @@ For a full page or a general UI review, start with color-contrast, type-scale, s
 - Text lines: 45 to 75 characters, line height 1.5 to 1.6, aligned left, 16px side margins on mobile.
 - Tables: text left, numbers right, no vertical lines. Row height, padding and font: 52/16/15px, 40/12/14px or 32/8/13px.
 - Dividers: 6 to 8% opacity. Input borders: at least 3:1 contrast.
+- Toolbars: 3 to 5 labeled tools, with the rest under "More".
 - Icons: one set per product and one stroke width, matched to the label weight.
 - Avatars: 24, 32, 40 or 64px.
 - Close but not equal looks like a mistake: match values, or make them clearly different. Headings are at least 1.5x body, and gaps are equal or doubled.

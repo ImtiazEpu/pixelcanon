@@ -74,6 +74,7 @@ Or type `/pixelcanon` with a question. Claude reads only the topics your task ne
 | Spacing in forms | `/pixelcanon check our forms for label and button spacing` |
 | Inputs | `/pixelcanon review our inputs for labels, focus, errors and mobile keyboards` |
 | Shadows | `/pixelcanon find every box-shadow and map it to card, menu or dialog` |
+| Toolbars | `/pixelcanon simplify the editor toolbar and suggest what goes under More` |
 | Icons | `/pixelcanon check for mixed icon sets and stroke widths` |
 | Alignment | `/pixelcanon count the left edges on the profile page` |
 | Color | `/pixelcanon count the accent elements on each screen and suggest what to make neutral` |

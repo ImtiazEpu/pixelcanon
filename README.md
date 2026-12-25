@@ -27,6 +27,7 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 |---|---|
 | [User avatars](skills/pixelcanon/references/avatars.md) | Fallback initials, shapes, stacks, status dots, sizes |
 | [Icons](skills/pixelcanon/references/icons.md) | One set, stroke and text weight, comparing five free libraries |
+| [Toolbars and choices](skills/pixelcanon/references/toolbars.md) | How many tools, labels, More menus, shortcuts |
 | [Shadows and elevation](skills/pixelcanon/references/shadows.md) | Light direction, two layers, tint, shadow levels |
 | [Content layout](skills/pixelcanon/references/content-layout.md) | F-pattern scanning, headings, key message placement |
 | [Type scale](skills/pixelcanon/references/type-scale.md) | One ratio, five sizes, line height, two weights |
