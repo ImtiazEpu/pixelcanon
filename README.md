@@ -33,6 +33,7 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Readable text](skills/pixelcanon/references/readable-text.md) | Line length, line height, alignment, mobile margins |
 | [Spacing scale](skills/pixelcanon/references/spacing-scale.md) | One scale, three gaps per screen, grid check |
 | [White space and grouping](skills/pixelcanon/references/form-spacing.md) | Labels, section headings, captions, form buttons |
+| [Text inputs](skills/pixelcanon/references/text-inputs.md) | Labels, size, focus ring, borders, errors, keyboards |
 | [Alignment](skills/pixelcanon/references/alignment.md) | Left edges, 8px grid, table columns |
 | [Visual balance](skills/pixelcanon/references/visual-balance.md) | Visual weight, accents as counterweights, fold test |
 | [Color balance](skills/pixelcanon/references/color-balance.md) | 60/30/10, accent count, tinted grays, blur test |

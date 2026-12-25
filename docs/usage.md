@@ -63,6 +63,7 @@ Fixing one topic at a time keeps each change easy to check.
 |---|---|
 | Spacing | `/pixelcanon list every off-scale gap and suggest the nearest step` |
 | Spacing in forms | `/pixelcanon check our forms for label and button spacing` |
+| Inputs | `/pixelcanon review our inputs for labels, focus, errors and mobile keyboards` |
 | Shadows | `/pixelcanon find every box-shadow and map it to card, menu or dialog` |
 | Icons | `/pixelcanon check for mixed icon sets and stroke widths` |
 | Alignment | `/pixelcanon count the left edges on the profile page` |

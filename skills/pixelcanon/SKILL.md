@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for avatars, icons, shadows, page and content layout, type scale, readable text, spacing scale, form spacing, alignment, visual balance, color balance, toasts, instant feedback, dark mode, empty space, borders, status badges, table density, share dialogs, team member pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for avatars, icons, shadows, page and content layout, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, toasts, instant feedback, dark mode, empty space, borders, status badges, table density, share dialogs, team member pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -30,6 +30,7 @@ In each file, "Rules" holds the core rules, and "Implementation notes" covers ac
 | Body text, line length, line height, docs, emails | [readable-text.md](references/readable-text.md) |
 | Any layout, spacing tokens, inconsistent gaps | [spacing-scale.md](references/spacing-scale.md) |
 | Forms, labels, captions, label and value rows | [form-spacing.md](references/form-spacing.md) |
+| Text fields, validation, focus rings, mobile keyboards | [text-inputs.md](references/text-inputs.md) |
 | Layout edges, grids, table column alignment | [alignment.md](references/alignment.md) |
 | Page composition, visual weight, lopsided layouts | [visual-balance.md](references/visual-balance.md) |
 | Palettes, accent colors, tinted grays, busy screens | [color-balance.md](references/color-balance.md) |
@@ -50,6 +51,7 @@ For a full page or a general UI review, start with type-scale, spacing-scale, co
 
 - Spacing scale: 4, 8, 16, 24, 32 and 48px. Most screens need only 8, 16 and 32px.
 - Form spacing: label 8px from its field, 24px from the field above.
+- Inputs: visible label, 44px tall, 16px text, 2px focus ring with a 2px offset, errors after leaving the field.
 - Groups: space around is at least 2x the space inside.
 - Left edges: 1 main, 3 at most. Never 1 to 4px apart.
 - Color: about 60% neutral, 30% surfaces and 10% accent, with three accent elements at most.
