@@ -1,0 +1,14 @@
+{
+  "name": "pixelcanon",
+  "displayName": "PixelCanon",
+  "version": "1.1.0",
+  "description": "Exact UI design rules for building and reviewing interfaces: spacing, alignment, shadows, borders, toasts, avatars, dark mode and more",
+  "author": {
+    "name": "Imtiaz Ahmed",
+    "url": "https://github.com/ImtiazEpu"
+  },
+  "homepage": "https://github.com/ImtiazEpu/pixelcanon",
+  "repository": "https://github.com/ImtiazEpu/pixelcanon",
+  "license": "MIT",
+  "keywords": ["ui", "design", "ux", "frontend", "accessibility", "design-review"]
+}

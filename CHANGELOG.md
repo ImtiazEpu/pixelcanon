@@ -4,6 +4,16 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+## 1.1.0 - 2026-12-25
+
+### Added
+
+- Install from the Claude Code plugin marketplace
+
+### Changed
+
+- The skill moved to `skills/pixelcanon/`. For a manual install, copy that folder instead of cloning the repository into `~/.claude/skills`.
+
 ## 1.0.0 - 2026-12-25
 
 ### Added

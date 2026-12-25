@@ -1,0 +1,16 @@
+{
+  "name": "pixelcanon",
+  "description": "Exact UI design rules for Claude Code",
+  "owner": {
+    "name": "Imtiaz Ahmed",
+    "url": "https://github.com/ImtiazEpu"
+  },
+  "plugins": [
+    {
+      "name": "pixelcanon",
+      "source": "./",
+      "description": "Exact UI design rules for building and reviewing interfaces: spacing, alignment, shadows, borders, toasts, avatars, dark mode and more",
+      "category": "design"
+    }
+  ]
+}

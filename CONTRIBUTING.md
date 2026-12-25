@@ -43,13 +43,13 @@ AI-assisted contributions are fine, but you are responsible for checking every v
 2. Copy the template:
 
    ```bash
-   cp docs/topic-template.md references/<topic-name>.md
+   cp docs/topic-template.md skills/pixelcanon/references/<topic-name>.md
    ```
 
    Use lowercase words joined by hyphens, such as `empty-states.md`.
 
 3. Fill in every section. Delete the optional ones you don't need.
-4. In `SKILL.md`, add a row to the Topics table. If the current `description` doesn't cover your topic, extend it and keep it short.
+4. In `skills/pixelcanon/SKILL.md`, add a row to the Topics table. If the current `description` doesn't cover your topic, extend it and keep it short.
 5. In `README.md`, add a row to the Topics table.
 6. In `CHANGELOG.md`, add a line under "Unreleased".
 
@@ -64,8 +64,18 @@ AI-assisted contributions are fine, but you are responsible for checking every v
 
 ## Test your change
 
-1. Install your branch as a skill, by cloning your fork into `~/.claude/skills/pixelcanon`.
-2. Open Claude Code in a project with UI, and run `/skills` to check that it is listed.
+1. Check the plugin files from the repository root:
+
+   ```bash
+   claude plugin validate .
+   ```
+
+2. Open Claude Code with your branch loaded, from a project with UI:
+
+   ```bash
+   claude --plugin-dir /path/to/your/pixelcanon
+   ```
+
 3. Ask for something your topic covers, without naming the skill. Check that Claude reads your file.
 4. Ask for a review of a screen that breaks one of your rules. Check that Claude finds it.
 
@@ -84,6 +94,13 @@ Write commit messages in the imperative, and keep each pull request to one topic
 ## Review
 
 A maintainer checks the reasoning, the values, accessibility and overlap with other topics. You may be asked for changes. A new rule needs a clear reason before it can be merged.
+
+## Releases (maintainers)
+
+Plugin users only receive an update when the version changes. For each release:
+
+1. Raise `version` in `.claude-plugin/plugin.json`.
+2. Move the "Unreleased" lines in `CHANGELOG.md` under the same version and date.
 
 ## Questions
 

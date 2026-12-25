@@ -1,118 +1,158 @@
 # Installation guide
 
-Choose where the skill should be available:
+There are two ways to install PixelCanon in Claude Code. Use one of them, not both.
 
-| Scope | Location | Use when |
+| | Plugin marketplace | Manual install |
 |---|---|---|
-| Personal | `~/.claude/skills/pixelcanon` | You want it in all your projects on this computer |
-| Project | `.claude/skills/pixelcanon` | You want it in one repository, or shared with your team |
-| Claude app | Uploaded to your account | You use Claude on the web, desktop or mobile |
+| Best for | Most people | Editing the rules, or committing them to a project |
+| Installs with | Two commands in Claude Code | Git clone and copy |
+| Updates with | Two commands | Pull and copy again |
+| Command | `/pixelcanon:pixelcanon` | `/pixelcanon` |
 
-## Requirements
+You need [Claude Code](https://code.claude.com/docs/en/overview). Both options also need Git. The skill is plain Markdown and runs no scripts.
 
-- [Claude Code](https://code.claude.com/docs/en/overview) for the personal and project options
-- Git, or the ZIP download below
-- No other dependencies. The skill is plain Markdown and runs no scripts.
+## Option 1: Plugin marketplace
 
-## Personal install
+Inside Claude Code:
 
-macOS, Linux, WSL or Git Bash:
+1. Add this repository as a marketplace:
 
-```bash
-git clone https://github.com/ImtiazEpu/pixelcanon.git ~/.claude/skills/pixelcanon
+   ```text
+   /plugin marketplace add ImtiazEpu/pixelcanon
+   ```
+
+2. Install the plugin:
+
+   ```text
+   /plugin install pixelcanon@pixelcanon
+   ```
+
+3. Load it with `/reload-plugins`, or start a new session.
+
+With Claude Code 2.1.275 or later, you can do steps 1 and 2 together:
+
+```text
+/plugin install pixelcanon --marketplace ImtiazEpu/pixelcanon
 ```
 
-Windows PowerShell:
+The same works from your terminal:
+
+```bash
+claude plugin marketplace add ImtiazEpu/pixelcanon
+claude plugin install pixelcanon@pixelcanon
+```
+
+To install it only for the current project and share it through the project's settings, add `--scope project` to the terminal install command.
+
+## Option 2: Manual install
+
+### Global
+
+Available in all your projects. On macOS, Linux, WSL or Git Bash:
+
+```bash
+git clone https://github.com/ImtiazEpu/pixelcanon.git
+mkdir -p ~/.claude/skills
+cp -r pixelcanon/skills/pixelcanon ~/.claude/skills/
+```
+
+On Windows PowerShell:
 
 ```powershell
-git clone https://github.com/ImtiazEpu/pixelcanon.git "$HOME\.claude\skills\pixelcanon"
+git clone https://github.com/ImtiazEpu/pixelcanon.git
+New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
+Copy-Item -Recurse pixelcanon\skills\pixelcanon "$HOME\.claude\skills\"
 ```
 
-## Project install
+### Project
 
-Run these from the root of your project.
-
-**Only for you.** Clone it, and keep it out of the project's commits:
+Available in one project. Run this from the project root:
 
 ```bash
-git clone https://github.com/ImtiazEpu/pixelcanon.git .claude/skills/pixelcanon
-echo ".claude/skills/pixelcanon/" >> .git/info/exclude
+git clone https://github.com/ImtiazEpu/pixelcanon.git /tmp/pixelcanon
+mkdir -p .claude/skills
+cp -r /tmp/pixelcanon/skills/pixelcanon .claude/skills/
 ```
 
-**Shared with your team.** Add it as a submodule, so everyone uses the same version:
+To share it with your team, commit the folder:
 
 ```bash
-git submodule add https://github.com/ImtiazEpu/pixelcanon.git .claude/skills/pixelcanon
-git commit -m "Add pixelcanon skill"
+git add .claude/skills/pixelcanon
+git commit -m "Add PixelCanon skill"
 ```
 
-Teammates then run this after they pull:
+If the skill is in both places, Claude Code uses the global copy.
 
-```bash
-git submodule update --init
-```
+### Without Git
 
-If the skill is installed in both places, Claude Code uses the personal copy.
+On the repository page, select **Code**, then **Download ZIP**. Unzip it, and copy the `skills/pixelcanon` folder into `~/.claude/skills/` or your project's `.claude/skills/`.
 
-## Install without Git
-
-1. On the repository page, select **Code**, then **Download ZIP**.
-2. Unzip it, and rename the folder from `pixelcanon-main` to `pixelcanon`.
-3. Move the folder into `~/.claude/skills/`.
-
-`SKILL.md` must end up at `~/.claude/skills/pixelcanon/SKILL.md`, not one folder deeper.
+`SKILL.md` must end up at `skills/pixelcanon/SKILL.md` inside the `.claude` folder, not one level deeper.
 
 ## Claude app
 
-1. Download the ZIP, unzip it and rename the folder to `pixelcanon`.
-2. Zip that folder again, so that `pixelcanon` is the top-level folder in the ZIP.
+1. Download the ZIP from the repository page and unzip it.
+2. Zip the `skills/pixelcanon` folder by itself, so that `pixelcanon` is the top-level folder in the new ZIP.
 3. Upload it by following [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 Uploading needs code execution turned on. On a work account, an owner may control it.
 
 ## Check that it works
 
-1. In Claude Code, run `/skills`. `pixelcanon` should be in the list.
-2. Run a quick test:
+Run `/skills` in Claude Code, and check that `pixelcanon` is listed. Then try:
 
-   ```text
-   /pixelcanon what are the card, menu and dialog shadow values?
-   ```
+```text
+Use the pixelcanon skill: what are the card, menu and dialog shadow values?
+```
 
-   Claude should answer `0 4px 8px`, `0 12px 24px` and `0 24px 48px`.
+Claude should answer `0 4px 8px`, `0 12px 24px` and `0 24px 48px`.
 
 ## Update
 
-```bash
-# Personal
-git -C ~/.claude/skills/pixelcanon pull
+**Plugin marketplace:**
 
-# Project submodule
-git submodule update --remote .claude/skills/pixelcanon
-git commit -am "Update pixelcanon skill"
+```bash
+claude plugin marketplace update pixelcanon
+claude plugin update pixelcanon@pixelcanon
 ```
 
-See the [changelog](../CHANGELOG.md) for what changed. If you used the ZIP, download it again and replace the folder.
+Restart Claude Code to use the new version.
+
+**Manual install.** Run this from the folder that holds your clone:
+
+```bash
+git -C pixelcanon pull
+rm -rf ~/.claude/skills/pixelcanon
+cp -r pixelcanon/skills/pixelcanon ~/.claude/skills/
+```
+
+This replaces any edits you made to the installed copy. See the [changelog](../CHANGELOG.md) for what changed.
 
 ## Uninstall
 
-```bash
-# Personal
-rm -rf ~/.claude/skills/pixelcanon
+**Plugin marketplace:**
 
-# Project submodule
-git submodule deinit -f .claude/skills/pixelcanon
-git rm -f .claude/skills/pixelcanon
+```bash
+claude plugin uninstall pixelcanon@pixelcanon
+claude plugin marketplace remove pixelcanon
+```
+
+**Manual install:**
+
+```bash
+rm -rf ~/.claude/skills/pixelcanon   # global
+rm -rf .claude/skills/pixelcanon     # project
 ```
 
 ## Troubleshooting
 
 | Problem | Try |
 |---|---|
-| The skill isn't in `/skills` | Check the path to `SKILL.md`, then run `/reload-skills` |
-| It's listed, but Claude doesn't use it | Call it with `/pixelcanon`, or mention UI, layout or design in your request |
-| `destination path already exists` when cloning | It's already installed. Use the update command instead |
-| Your project copy is ignored | Remove the personal copy, which takes priority |
-| The submodule folder is empty | Run `git submodule update --init` |
+| `/plugin` isn't recognized | Update Claude Code |
+| Plugin installed, but the skill is missing | Run `/reload-plugins`, or start a new session |
+| Manual install isn't in `/skills` | Check the path to `SKILL.md`, then run `/reload-skills` |
+| The skill is listed twice | You used both options. Remove one |
+| `/pixelcanon` isn't found | With the plugin, the command is `/pixelcanon:pixelcanon` |
+| It's listed, but Claude doesn't use it | Call it directly, or mention UI, layout or design in your request |
 
 Still stuck? [Open an issue](https://github.com/ImtiazEpu/pixelcanon/issues) with your operating system and the output of `claude --version`.

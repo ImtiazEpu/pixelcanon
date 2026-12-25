@@ -1,5 +1,7 @@
 # Usage guide
 
+The examples use `/pixelcanon`, the command for a manual install. If you installed the plugin, type `/pixelcanon:pixelcanon` instead.
+
 ## Two ways to use the skill
 
 **Automatically.** Ask for UI work as usual. Claude loads the skill when your request matches it:
@@ -86,7 +88,7 @@ To make an exception to a rule, add it in the same place:
 
 ## Turn off automatic use
 
-To use the skill only when you type its name, add this to `~/.claude/settings.json`:
+With a manual install, you can use the skill only when you type its name. Add this to `~/.claude/settings.json`:
 
 ```json
 {
@@ -96,7 +98,7 @@ To use the skill only when you type its name, add this to `~/.claude/settings.js
 }
 ```
 
-Use `"off"` to disable it completely.
+Use `"off"` to disable it completely. If you installed the plugin, turn it off with `claude plugin disable pixelcanon@pixelcanon`.
 
 ## Limits
 

@@ -23,36 +23,75 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 
 | Topic | Covers |
 |---|---|
-| [User avatars](references/avatars.md) | Fallback initials, shapes, stacks, status dots, sizes |
-| [Shadows and elevation](references/shadows.md) | Light direction, shadow levels, opacity |
-| [Content layout](references/content-layout.md) | F-pattern scanning, headings, key message placement |
-| [White space and grouping](references/form-spacing.md) | Labels, section headings, captions, form buttons |
-| [Alignment](references/alignment.md) | Left edges, 8px grid, table columns |
-| [Toast notifications](references/toasts.md) | Duration, position, stacking, Undo, accessibility |
-| [Dark mode depth](references/dark-mode-depth.md) | Surface levels (incomplete, help welcome) |
-| [Empty space and focus](references/empty-space.md) | Density, emphasis, line length |
-| [Borders and dividers](references/borders.md) | When to use lines, opacity, insets, inputs |
+| [User avatars](skills/pixelcanon/references/avatars.md) | Fallback initials, shapes, stacks, status dots, sizes |
+| [Shadows and elevation](skills/pixelcanon/references/shadows.md) | Light direction, shadow levels, opacity |
+| [Content layout](skills/pixelcanon/references/content-layout.md) | F-pattern scanning, headings, key message placement |
+| [White space and grouping](skills/pixelcanon/references/form-spacing.md) | Labels, section headings, captions, form buttons |
+| [Alignment](skills/pixelcanon/references/alignment.md) | Left edges, 8px grid, table columns |
+| [Toast notifications](skills/pixelcanon/references/toasts.md) | Duration, position, stacking, Undo, accessibility |
+| [Dark mode depth](skills/pixelcanon/references/dark-mode-depth.md) | Surface levels (incomplete, help welcome) |
+| [Empty space and focus](skills/pixelcanon/references/empty-space.md) | Density, emphasis, line length |
+| [Borders and dividers](skills/pixelcanon/references/borders.md) | When to use lines, opacity, insets, inputs |
 
 ## Install
 
-For all your projects, on macOS, Linux, WSL or Git Bash:
+Choose one of the two options. You don't need both.
 
-```bash
-git clone https://github.com/ImtiazEpu/pixelcanon.git ~/.claude/skills/pixelcanon
+### Option 1: Plugin marketplace (recommended)
+
+Run these inside Claude Code:
+
+```text
+/plugin marketplace add ImtiazEpu/pixelcanon
+/plugin install pixelcanon@pixelcanon
 ```
 
-Then run `/skills` in Claude Code to check that `pixelcanon` is listed.
+Or in one step, with Claude Code 2.1.275 or later:
 
-The [installation guide](docs/installation.md) covers Windows, single projects, teams, installing without Git, the Claude app and troubleshooting.
+```text
+/plugin install pixelcanon --marketplace ImtiazEpu/pixelcanon
+```
+
+Then run `/reload-plugins`, or start a new session.
+
+### Option 2: Manual install
+
+Clone the repository, then copy the skill folder to where you want it.
+
+**Global**, for all your projects:
+
+```bash
+git clone https://github.com/ImtiazEpu/pixelcanon.git
+mkdir -p ~/.claude/skills
+cp -r pixelcanon/skills/pixelcanon ~/.claude/skills/
+```
+
+**Project**, for one project. Run this from the project root:
+
+```bash
+git clone https://github.com/ImtiazEpu/pixelcanon.git /tmp/pixelcanon
+mkdir -p .claude/skills
+cp -r /tmp/pixelcanon/skills/pixelcanon .claude/skills/
+```
+
+Commit `.claude/skills/pixelcanon` to share it with your team.
+
+The [installation guide](docs/installation.md) covers Windows, updates, removal, the Claude app and troubleshooting.
 
 ## Usage
 
-Claude Code can load the skill by itself when you work on UI. You can also call it directly:
+Claude Code can load the skill by itself when you work on UI. To call it directly, use the command for your install:
+
+| Installed with | Command |
+|---|---|
+| Plugin marketplace | `/pixelcanon:pixelcanon` |
+| Manual install | `/pixelcanon` |
+
+For example:
 
 ```text
-/pixelcanon review the settings page and list what to fix
-/pixelcanon build a toast component for this project
-/pixelcanon check our forms for spacing and alignment problems
+/pixelcanon:pixelcanon review the settings page and list what to fix
+/pixelcanon:pixelcanon build a toast component for this project
 ```
 
 A review lists each issue with its location, the rule, the current value and a suggested value. It doesn't change code unless you ask.
@@ -63,12 +102,17 @@ The [usage guide](docs/usage.md) has more prompts, and shows how to combine the 
 
 ```text
 pixelcanon/
-├── SKILL.md              Entry point: when to use the skill, topic index, quick values
-├── references/           One file per topic, read only when the task needs it
+├── .claude-plugin/
+│   ├── marketplace.json      Lets Claude Code add this repository as a marketplace
+│   └── plugin.json           Plugin name, version and details
+├── skills/
+│   └── pixelcanon/
+│       ├── SKILL.md          When to use the skill, topic index, quick values
+│       └── references/       One file per topic, read only when needed
 ├── docs/
-│   ├── installation.md   Install, update, uninstall, troubleshoot
-│   ├── usage.md          Example prompts and settings
-│   └── topic-template.md Starting point for a new topic
+│   ├── installation.md       Install, update, uninstall, troubleshoot
+│   ├── usage.md              Example prompts and settings
+│   └── topic-template.md     Starting point for a new topic
 ├── CONTRIBUTING.md
 ├── CODE_OF_CONDUCT.md
 ├── CHANGELOG.md
@@ -86,13 +130,18 @@ If a project style would make the UI unusable for some people, accessibility com
 
 ## Update and uninstall
 
+If you used the plugin marketplace, run these in your terminal:
+
 ```bash
 # Update
-git -C ~/.claude/skills/pixelcanon pull
+claude plugin marketplace update pixelcanon
+claude plugin update pixelcanon@pixelcanon
 
 # Uninstall
-rm -rf ~/.claude/skills/pixelcanon
+claude plugin uninstall pixelcanon@pixelcanon
 ```
+
+For a manual install, see [Update](docs/installation.md#update) and [Uninstall](docs/installation.md#uninstall).
 
 ## Contributing
 
