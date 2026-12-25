@@ -7,6 +7,7 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 ### Added
 
 - Copy buttons topic: confirming only real copies, a 2 second reset, raw values and announcements
+- Scroll position topic: back to the same place, fixed headers, section links and endless lists
 
 ## 1.15.0 - 2026-12-25
 
