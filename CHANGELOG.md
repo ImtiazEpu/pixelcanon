@@ -4,6 +4,10 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+### Changed
+
+- Dark mode topic is now complete: near-black page, three text levels, calmer accents, see-through lines and images
+
 ## 1.14.0 - 2026-12-25
 
 ### Added

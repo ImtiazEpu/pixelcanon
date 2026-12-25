@@ -7,7 +7,7 @@ Thanks for helping improve PixelCanon. This guide covers what we accept and how 
 - **Add a topic** that isn't covered yet.
 - **Improve a topic** with a missing rule, a clearer value or a useful edge case.
 - **Correct a mistake**, such as a wrong value, outdated research or a broken link.
-- **Complete a topic** marked as incomplete.
+- **Improve a topic** with a missing case or a clearer example.
 - **Improve a workflow** in `skills/pixelcanon/workflows/`. The folders `skills/audit`, `design`, `review` and `restyle` only start these, so keep the steps in the workflow files.
 
 For a new topic or a change to an existing rule, open an issue first so we can agree on the scope. Small fixes can go straight to a pull request.

@@ -55,7 +55,7 @@ For other UI work, such as a small fix, use the steps above.
 | Gradients, banding, text on gradients | [gradients.md](references/gradients.md) |
 | Toasts, snackbars, Undo, temporary messages | [toasts.md](references/toasts.md) |
 | Likes, toggles, pending states, slow requests, offline changes | [instant-feedback.md](references/instant-feedback.md) |
-| Dark themes, surface colors | [dark-mode-depth.md](references/dark-mode-depth.md) (incomplete) |
+| Dark themes, surfaces, text, accents, images | [dark-mode-depth.md](references/dark-mode-depth.md) |
 | Skeletons, shimmer, spinners, layout shift | [skeletons.md](references/skeletons.md) |
 | Loading, empty, error, offline and no-access states | [screen-states.md](references/screen-states.md) |
 | Phones, breakpoints, touch targets, tables on small screens | [responsive-layouts.md](references/responsive-layouts.md) |
@@ -154,4 +154,5 @@ For a full page or a general UI review, start with color-contrast, type-scale, s
 - Table cells: a dash for missing, never cut numbers, and row actions on hover, focus and touch.
 - Tables on phones: identity, value and state in two lines, with the rest one tap away.
 - Radius: 4, 8, 12, 16px or full. Inner = outer - padding, ring = radius + gap, square on an edge.
+- Dark mode: near-black page, lighter surfaces for higher levels, no pure white text, and a calmer accent.
 - Toasts: 4s plus 1s per 10 words, 3 at most.

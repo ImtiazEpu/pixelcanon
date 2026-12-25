@@ -74,7 +74,7 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Corner radius](skills/pixelcanon/references/corner-radius.md) | Scale, nested corners, pills, edges, rings, images |
 | [Toast notifications](skills/pixelcanon/references/toasts.md) | Duration, position, stacking, Undo, accessibility |
 | [Instant feedback](skills/pixelcanon/references/instant-feedback.md) | Updating before the server replies, pending items, retries, rollback |
-| [Dark mode depth](skills/pixelcanon/references/dark-mode-depth.md) | Surface levels, light edges (incomplete, help welcome) |
+| [Dark mode](skills/pixelcanon/references/dark-mode-depth.md) | Surfaces, text levels, calmer accents, lines, images |
 | [Screen states](skills/pixelcanon/references/screen-states.md) | Loading, empty, error, partial, no access |
 | [Responsive layouts](skills/pixelcanon/references/responsive-layouts.md) | 320px, touch targets, tables and menus on phones |
 | [Empty space and focus](skills/pixelcanon/references/empty-space.md) | Density, emphasis, line length |
