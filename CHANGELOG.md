@@ -4,6 +4,10 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+### Added
+
+- Money screens topic: balances, signed transactions, a review step, transfer status and card freeze
+
 ## 1.7.0 - 2026-12-25
 
 ### Added

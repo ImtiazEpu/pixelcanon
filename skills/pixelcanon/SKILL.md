@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for design tokens, corner radius, avatars, icons, toolbars, shadows, page and content layout, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, dark mode, screen states, responsive layouts, empty space, borders, status badges, table density, share dialogs, team member pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for design tokens, corner radius, avatars, icons, toolbars, shadows, page and content layout, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, dark mode, screen states, responsive layouts, empty space, borders, status badges, table density, share dialogs, team member pages, money and payment screens, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -62,6 +62,7 @@ For other UI work, such as a small fix, use the steps above.
 | Data tables, long lists, density settings | [table-density.md](references/table-density.md) |
 | Share dialogs, invites, roles, public links | [share-dialogs.md](references/share-dialogs.md) |
 | Team settings, member lists, seats, invites, roles | [team-members.md](references/team-members.md) |
+| Balances, transactions, transfers, checkout, payment cards | [money-screens.md](references/money-screens.md) |
 | Near-duplicate sizes, gaps and grays | [clear-differences.md](references/clear-differences.md) |
 
 For a full page or a general UI review, start with color-contrast, type-scale, spacing-scale, color-balance, clear-differences, alignment, empty-space, form-spacing, borders, screen-states and responsive-layouts, then add the topics for the components on the page.
@@ -88,6 +89,7 @@ For a full page or a general UI review, start with color-contrast, type-scale, s
 - Avatars: 24, 32, 40 or 64px.
 - Close but not equal looks like a mistake: match values, or make them clearly different. Headings are at least 1.5x body, and gaps are equal or doubled.
 - Status badges: 4 colors at most, a 12% tint, an icon, 22px high with 12px text.
+- Money: the balance is the largest text, every amount has a sign, and a review step comes before sending.
 - Instant feedback: update safe actions before the server replies. Never do this for payments or permanent deletion.
 - States: design loading, empty, error and success. Layouts work at 320px wide.
 - Toasts: 4s plus 1s per 10 words, 3 at most.
