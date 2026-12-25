@@ -29,7 +29,7 @@ Problem: "Select all" can mean 6 rows or 247, and people find out which only aft
 ## How this fits with other topics
 
 - For the mixed checkbox, see [selection-controls.md](selection-controls.md). For the table itself, see [data-tables.md](data-tables.md).
-- **Undo time:** [toasts.md](toasts.md) gives 5 to 8 seconds for one item. Use about 10 for many, because a mistake costs more. For dialogs, see [sheets-dialogs.md](sheets-dialogs.md).
+- **Undo time:** [toasts.md](toasts.md) gives 5 to 8 seconds for one item. Use about 10 for many, because a mistake costs more. For confirming, see [destructive-actions.md](destructive-actions.md).
 
 ## Implementation notes
 

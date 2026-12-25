@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for design tokens, avatars, icons, buttons, toolbars, shadows, layout, typography, spacing, forms, alignment, balance, color, contrast, gradients, toasts, feedback, skeletons, dark mode, screen states, responsive layouts, empty space, borders, badges, cards, tables, share dialogs, team pages, payments, billing, editors, search and filters, onboarding, permission prompts, charts, tree views, AI prompt inputs, checkout, voice messages, command palettes, selection controls, sheets and dialogs, view transitions, success states, kanban boards, pricing, calendars, chat, landing pages, dense tools, dashboards, corner radius, number formatting, double submits, copy buttons, scroll position, resizable panels, pull to refresh, bulk actions, disabled buttons, hover and touch, long content, instant updates, settings pages, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for design tokens, avatars, icons, buttons, toolbars, shadows, layout, typography, spacing, forms, alignment, balance, color, contrast, gradients, toasts, feedback, skeletons, dark mode, screen states, responsive layouts, empty space, borders, badges, cards, tables, share dialogs, team pages, payments, billing, editors, search and filters, onboarding, permission prompts, charts, tree views, AI prompt inputs, checkout, voice messages, command palettes, selection controls, sheets and dialogs, view transitions, success states, kanban boards, pricing, calendars, chat, landing pages, dense tools, dashboards, corner radius, number formatting, double submits, copy buttons, scroll position, resizable panels, pull to refresh, bulk actions, disabled buttons, hover and touch, long content, settings pages, autosave, inline editing, destructive actions, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -105,8 +105,10 @@ For other UI work, such as a small fix, use the steps above.
 | Disabled submit buttons, missing fields, busy buttons | [disabled-buttons.md](references/disabled-buttons.md) |
 | Hover actions on touch screens, sticky hover | [hover-and-touch.md](references/hover-and-touch.md) |
 | Long names, file names, emails, links, real data | [long-content.md](references/long-content.md) |
-| Likes, reordering, order confirmation, optimistic UI | [instant-updates.md](references/instant-updates.md) |
 | Settings, preferences, delete workspace | [settings-pages.md](references/settings-pages.md) |
+| Autosave, drafts, offline edits, unsaved changes | [autosave.md](references/autosave.md) |
+| Click to edit titles, cells and labels | [inline-editing.md](references/inline-editing.md) |
+| Delete buttons, confirmation dialogs, closing accounts | [destructive-actions.md](references/destructive-actions.md) |
 | Near-duplicate sizes, gaps and grays | [clear-differences.md](references/clear-differences.md) |
 
 For a full page or a general UI review, start with color-contrast, type-scale, spacing-scale, color-balance, clear-differences, alignment, empty-space, form-spacing, borders, screen-states and responsive-layouts, then add the topics for the components on the page.
@@ -179,6 +181,8 @@ For a full page or a general UI review, start with color-contrast, type-scale, s
 - Disabled buttons: keep them enabled, explain on press, and move focus to the first problem.
 - Hover: only inside `@media (hover: hover)`, never for the main action, and always with focus too.
 - Long content: `min-width: 0` on the text, cut file names in the middle, and `overflow-wrap: anywhere` for links.
-- Instant updates: likes change at once and go back on failure. Money and access wait for the server.
 - Settings: preferences save at once, account details need Save, and dangerous actions sit last and apart.
+- Autosave: save about 800ms after typing stops, and say Saved only when the server confirms.
+- Inline editing: nothing moves, Enter saves, Escape cancels, and a failed save keeps the text.
+- Destructive actions: undo when possible, name the action on the button, and use red for nothing else.
 - Toasts: 4s plus 1s per 10 words, 3 at most.

@@ -29,8 +29,8 @@ Problem: forty settings in one long list, some save by themselves and some don't
 ## How this fits with other topics
 
 - For switches and checkboxes, see [selection-controls.md](selection-controls.md). A form with a Save button uses checkboxes, not switches.
-- For members and roles, see [team-members.md](team-members.md). For confirming, see [sheets-dialogs.md](sheets-dialogs.md).
-- For instant changes that fail, see [instant-updates.md](instant-updates.md).
+- For members and roles, see [team-members.md](team-members.md). For deleting safely, see [destructive-actions.md](destructive-actions.md).
+- For instant changes that fail, see [instant-feedback.md](instant-feedback.md).
 
 ## Implementation notes
 
@@ -41,7 +41,7 @@ Problem: forty settings in one long list, some save by themselves and some don't
 - Give each section and setting its own link, so help pages and support can point to it.
 - Mark changed settings with text or an icon and a name, such as "Changed from default", not only a colored dot.
 - If an administrator has locked a setting, show it with the reason.
-- Before a permanent deletion, say exactly what will be lost and for whom, and offer an export. Consider a waiting time, such as 30 days, in which it can be restored.
+- Before a permanent deletion, say exactly what will be lost and for whom, and offer an export. Consider a waiting time, such as 14 to 30 days, in which it can be restored.
 - Typing the name is for rare, serious actions only. Allow pasting, and don't demand the exact capital letters unless they matter.
 - Show red on the dangerous action itself, not on the whole page.
 - On a phone, show the list of sections first, then one section per screen.

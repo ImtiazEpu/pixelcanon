@@ -4,6 +4,16 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+### Added
+
+- Autosave topic: saving after a pause, an honest status, offline edits, conflicts and leaving the page
+- Inline editing topic: a visible hint, no movement, Enter and Escape, and failed saves that keep the text
+- Destructive actions topic: undo first, named buttons, safe placement, red only for destruction and a waiting time
+
+### Changed
+
+- The instant updates topic from 1.17.0 is now part of the instant feedback topic, because both covered the same rules
+
 ## 1.17.0 - 2026-12-25
 
 ### Added

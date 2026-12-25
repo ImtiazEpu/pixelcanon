@@ -1,6 +1,6 @@
 # Instant feedback
 
-- Applies to: likes, checkboxes, reordering, chat messages, any action that waits for a server. Also called optimistic UI.
+- Applies to: likes, checkboxes, reordering, chat messages, orders, any action that waits for a server. Also called optimistic UI.
 
 ## Rules
 
@@ -16,7 +16,7 @@ Problem: if the screen changes only after the server replies, every tap feels as
 |---|---|---|
 | Like, check, reorder | Yes | Nothing, or a subtle pending style |
 | Chat message | Yes | 60% opacity and a clock icon |
-| Payment, permanent delete | No | A disabled button that says "Processing…" |
+| Payment, booking, permanent delete, access change | No | A busy button that says "Processing…" |
 
 | Part | Mistake | Fix |
 |---|---|---|
@@ -26,11 +26,16 @@ Problem: if the screen changes only after the server replies, every tap feels as
 
 ## How this fits with other topics
 
+- For payments and double presses, see [submit-once.md](submit-once.md). For the busy button, see [disabled-buttons.md](disabled-buttons.md).
 - The failure message follows [toasts.md](toasts.md), including how long it stays.
 - To undo a normal delete, use the Undo toast there. The delete can show at once if it can still be reversed.
 
 ## Implementation notes
 
+- Three questions decide it: does it almost always work, can it be undone, and is a wrong screen for a few seconds harmless? If one answer is no, wait for the server.
+- The browser checks a form for speed, and the server checks everything again. Final prices, times and order numbers come from the reply, not from the browser.
+- No reply isn't a failure. Ask the server for the status before saying a payment failed.
+- Send the wanted result ("liked: true"), not "toggle", so a repeated request does no harm.
 - Keep the previous state before you change anything, so you can restore exactly that.
 - Taps can overlap. Cancel or ignore older replies, so a slow response doesn't overwrite a newer choice.
 - Give each request a unique key, so a retry can't create the item twice.
@@ -43,7 +48,7 @@ Problem: if the screen changes only after the server replies, every tap feels as
 ## Checklist
 
 - [ ] Safe actions change the screen before the request finishes
-- [ ] Payments and permanent deletes wait for confirmation
+- [ ] Payments, access changes and permanent deletes wait for confirmation
 - [ ] Pending items look different from confirmed ones
 - [ ] Changes made offline are queued and retried
 - [ ] Failures restore the old state and explain what happened

@@ -83,8 +83,10 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Disabled buttons](skills/pixelcanon/references/disabled-buttons.md) | Enabled with an explanation, focus on the problem, busy state |
 | [Hover and touch](skills/pixelcanon/references/hover-and-touch.md) | Hover queries, visible main action, extras on touch, target size |
 | [Long content](skills/pixelcanon/references/long-content.md) | Shrinking text, cutting the middle, equal-width digits, breaking links |
-| [Instant updates](skills/pixelcanon/references/instant-updates.md) | What to show at once, what waits for the server, going back on failure |
 | [Settings pages](skills/pixelcanon/references/settings-pages.md) | Two ways to save, groups, search, resets, dangerous actions |
+| [Autosave](skills/pixelcanon/references/autosave.md) | Saving after a pause, honest status, offline edits, conflicts, leaving |
+| [Inline editing](skills/pixelcanon/references/inline-editing.md) | Visible hint, no movement, Enter and Escape, failed saves |
+| [Destructive actions](skills/pixelcanon/references/destructive-actions.md) | Undo, named buttons, placement, red, waiting time |
 | [Toast notifications](skills/pixelcanon/references/toasts.md) | Duration, position, stacking, Undo, accessibility |
 | [Instant feedback](skills/pixelcanon/references/instant-feedback.md) | Updating before the server replies, pending items, retries, rollback |
 | [Dark mode](skills/pixelcanon/references/dark-mode-depth.md) | Surfaces, text levels, calmer accents, lines, images |
