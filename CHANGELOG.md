@@ -4,6 +4,12 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+## 1.1.1 - 2026-12-25
+
+### Added
+
+- PixelCanon logo, README banner, plugin icon and social preview image
+
 ## 1.1.0 - 2026-12-25
 
 ### Added

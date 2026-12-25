@@ -1,3 +1,5 @@
+![PixelCanon: a pixel cannon firing one square pixel](assets/banner.svg)
+
 # PixelCanon
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -109,6 +111,7 @@ pixelcanon/
 │   └── pixelcanon/
 │       ├── SKILL.md          When to use the skill, topic index, quick values
 │       └── references/       One file per topic, read only when needed
+├── assets/                   Logo, icon and social preview
 ├── docs/
 │   ├── installation.md       Install, update, uninstall, troubleshoot
 │   ├── usage.md              Example prompts and settings

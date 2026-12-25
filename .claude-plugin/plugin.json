@@ -1,8 +1,9 @@
 {
   "name": "pixelcanon",
   "displayName": "PixelCanon",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Exact UI design rules for building and reviewing interfaces: spacing, alignment, shadows, borders, toasts, avatars, dark mode and more",
+  "icon": "./assets/icon.png",
   "author": {
     "name": "Imtiaz Ahmed",
     "url": "https://github.com/imtiazepu"
