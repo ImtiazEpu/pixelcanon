@@ -74,6 +74,7 @@ Fixing one topic at a time keeps each change easy to check.
 | Sharing | `/pixelcanon review our share dialog for unclear access and roles` |
 | Team settings | `/pixelcanon review our members page for invites, seats and roles` |
 | Consistency | `/pixelcanon find font sizes, gaps and grays that are almost the same` |
+| Typography | `/pixelcanon map our font sizes and weights to one type scale` |
 | Text | `/pixelcanon check line length and headings on the blog template` |
 
 ## Use it with your own design system

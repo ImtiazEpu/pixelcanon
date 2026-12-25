@@ -4,6 +4,10 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+### Added
+
+- Type scale topic: one ratio, five sizes, line height and two weights
+
 ## 1.4.0 - 2026-12-25
 
 ### Added
