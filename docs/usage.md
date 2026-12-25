@@ -86,6 +86,7 @@ Or type `/pixelcanon` with a question. Claude reads only the topics your task ne
 | Contrast | `/pixelcanon calculate the contrast of every gray text color` |
 | Gradients | `/pixelcanon fix the gray middle in the hero gradient` |
 | Skeletons | `/pixelcanon replace the feed spinner with a matching skeleton` |
+| Overview cards | `/pixelcanon calm down the projects grid` |
 | Money screens | `/pixelcanon add a review step to the send money flow` |
 | Balance | `/pixelcanon check whether the dashboard looks lopsided or top-heavy` |
 | Tables | `/pixelcanon check column alignment and lines in our tables` |

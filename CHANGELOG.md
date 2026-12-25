@@ -4,12 +4,15 @@ Notable changes to this project are listed here. Versions follow [Semantic Versi
 
 ## Unreleased
 
+## 1.8.0 - 2026-12-25
+
 ### Added
 
 - Money screens topic: balances, signed transactions, a review step, transfer status and card freeze
 - Buttons topic: tap area, labels, one primary, loading, focus and disabled states
 - Loading skeletons topic: matching shapes, shimmer direction and zero layout shift
 - Font choice topic: picking a font that fits, loading it, and one family with two weights
+- Overview cards topic: quiet status, latest change, one menu and monospace for copyable text
 
 ## 1.7.0 - 2026-12-25
 

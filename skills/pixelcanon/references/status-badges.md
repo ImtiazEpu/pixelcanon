@@ -28,6 +28,7 @@ Problem: badges that share one style can't be told apart at a glance, and badges
 
 ## How this fits with other topics
 
+- For dense card grids where most items are fine, a dot and one word is quieter. See [overview-cards.md](overview-cards.md).
 - For table rows and row height, see [table-density.md](table-density.md). A 22px badge fits the 32px Dense row.
 - Icons should come from the same set as the rest of the product. See [icons.md](icons.md).
 - Amber for public links in [share-dialogs.md](share-dialogs.md) uses the same warning meaning.

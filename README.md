@@ -52,6 +52,7 @@ PixelCanon is a [Claude Code](https://claude.com/claude-code) skill that gives C
 | [Responsive layouts](skills/pixelcanon/references/responsive-layouts.md) | 320px, touch targets, tables and menus on phones |
 | [Empty space and focus](skills/pixelcanon/references/empty-space.md) | Density, emphasis, line length |
 | [Borders and dividers](skills/pixelcanon/references/borders.md) | When to use lines, opacity, insets, inputs |
+| [Overview cards](skills/pixelcanon/references/overview-cards.md) | Quiet status, latest change, one menu, monospace for copyable text |
 | [Status badges](skills/pixelcanon/references/status-badges.md) | Four meanings, tints, icons, labels, size |
 | [Table density](skills/pixelcanon/references/table-density.md) | Row height, padding and font presets, saved choices, touch defaults |
 | [Share dialogs](skills/pixelcanon/references/share-dialogs.md) | Roles, pending invites, copy link, public access warnings |

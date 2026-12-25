@@ -1,6 +1,6 @@
 ---
 name: pixelcanon
-description: UI design rules with exact values for design tokens, corner radius, avatars, icons, buttons, toolbars, shadows, page and content layout, font choice, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, loading skeletons, dark mode, screen states, responsive layouts, empty space, borders, status badges, table density, share dialogs, team member pages, money and payment screens, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
+description: UI design rules with exact values for design tokens, corner radius, avatars, icons, buttons, toolbars, shadows, page and content layout, font choice, type scale, readable text, spacing scale, form spacing, text inputs, alignment, visual balance, color balance, color contrast, gradients, toasts, instant feedback, loading skeletons, dark mode, screen states, responsive layouts, empty space, borders, status badges, overview cards, table density, share dialogs, team member pages, money and payment screens, and size, gap and gray scales. Use when building, styling, reviewing or auditing any web or app UI.
 ---
 
 # PixelCanon
@@ -61,6 +61,7 @@ For other UI work, such as a small fix, use the steps above.
 | Phones, breakpoints, touch targets, tables on small screens | [responsive-layouts.md](references/responsive-layouts.md) |
 | Dashboards, density, focus, line length | [empty-space.md](references/empty-space.md) |
 | Borders, dividers, settings lists, table lines, inputs | [borders.md](references/borders.md) |
+| Project lists, card grids, app dashboards | [overview-cards.md](references/overview-cards.md) |
 | Status badges, state labels, status columns | [status-badges.md](references/status-badges.md) |
 | Data tables, long lists, density settings | [table-density.md](references/table-density.md) |
 | Share dialogs, invites, roles, public links | [share-dialogs.md](references/share-dialogs.md) |
@@ -93,6 +94,7 @@ For a full page or a general UI review, start with color-contrast, type-scale, s
 - Icons: one set per product and one stroke width, matched to the label weight.
 - Avatars: 24, 32, 40 or 64px.
 - Close but not equal looks like a mistake: match values, or make them clearly different. Headings are at least 1.5x body, and gaps are equal or doubled.
+- Overview cards: status as a dot and one word, the latest change, and one menu for actions.
 - Status badges: 4 colors at most, a 12% tint, an icon, 22px high with 12px text.
 - Money: the balance is the largest text, every amount has a sign, and a review step comes before sending.
 - Instant feedback: update safe actions before the server replies. Never do this for payments or permanent deletion.
